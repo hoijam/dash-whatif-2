@@ -1,0 +1,39 @@
+{
+  "id": "001-helmet-off-moon",
+  "status": "draft",
+  "title": "Helmet off on the Moon: what really happens? 🌕",
+  "hook_text": "HELMET OFF ON THE MOON?",
+  "description": "What happens if you take your helmet off on the Moon? Dash the crash test dummy tries it so you never have to: no exploding, no instant freezing, but a very short timer.",
+  "tags": ["what if", "moon", "space", "vacuum", "science", "astronaut", "dash", "crash test dummy"],
+  "hashtags": ["#whatif", "#space", "#science"],
+  "poll": "Next episode: should Dash take his helmet off on MARS (A) or fall into JUPITER (B)? Comment A or B!",
+  "comment": "Sources + vote 👇\nA = Dash takes his helmet off on Mars\nB = Dash falls into Jupiter\nMost replies wins. Spotted a mistake? Tell me!",
+  "sources": [
+    {"title": "Scientific American: Survival in Space Unprotected Is Possible--Briefly", "url": "https://www.scientificamerican.com/article/survival-in-space-unprotected-possible/"},
+    {"title": "Aerospaceweb: Human Exposure to the Vacuum of Space", "url": "https://aerospaceweb.org/question/atmosphere/q0291.shtml"}
+  ],
+  "segments": [
+    {"text": "What happens if Dash takes off his helmet on the Moon? Spoiler: he does not explode.",
+     "visual": "Dash standing on the grey lunar surface, both hands on his helmet latch about to lift it off, planet Earth glowing in the black sky behind him, dramatic low angle",
+     "motion": "zoom_in"},
+    {"text": "Second zero: the air in his lungs rushes out. Holding his breath would be the worst move, because the expanding air would tear his lungs.",
+     "visual": "close-up of Dash with his helmet floating beside him, a puff of white vapor streaming out of his open mouth into black space",
+     "motion": "pan_right", "overlay": "0 s: LUNGS EMPTY"},
+    {"text": "Second ten: the spit on his tongue starts to boil. Not because it is hot, but because there is no pressure. A NASA test subject felt exactly this in the nineteen sixties.",
+     "visual": "extreme close-up of Dash's surprised face, tiny cartoon bubbles fizzing on his tongue, lunar horizon softly blurred behind",
+     "motion": "zoom_in", "overlay": "SPIT BOILS AT 37 °C"},
+    {"text": "Around second fifteen: lights out. Without oxygen, Dash gets about ten to fifteen seconds before he blacks out.",
+     "visual": "Dash slowly tipping backwards in low gravity on the Moon, eyes half closed, dust floating up around him in slow motion",
+     "motion": "clip", "clip_prompt": "Dash slowly falls backwards in slow-motion low gravity, moon dust drifting upward, camera slowly circles",
+     "overlay": "~15 s TO BLACKOUT"},
+    {"text": "Here is the twist: he does not freeze instantly. Vacuum is a great insulator, that is how a thermos works. And his blood does not boil, because his skin and veins keep it under pressure.",
+     "visual": "split composition: Dash lying peacefully on the lunar ground on one side, a giant silver thermos flask standing next to him like a monument",
+     "motion": "zoom_out", "overlay": "VACUUM = THERMOS"},
+    {"text": "If someone puts the pressure back within about ninety seconds, he can make it. After two minutes or so, it is game over.",
+     "visual": "a second astronaut figure rushing across the Moon toward Dash holding his helmet, a big glowing countdown ring in the sky",
+     "motion": "pan_left", "overlay": "90 s LIMIT"},
+    {"text": "Next time: Dash on Mars, or Dash falls into Jupiter? Comment A or B, because next we find out",
+     "visual": "Dash back in his helmet giving a thumbs up, standing between a small red planet Mars on the left and a giant striped Jupiter on the right",
+     "motion": "zoom_in", "dash": true}
+  ]
+}

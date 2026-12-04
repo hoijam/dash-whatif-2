@@ -1,0 +1,64 @@
+name: Produce episode
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode folder name, e.g. 001-helmet-off-moon"
+        required: true
+      action:
+        description: "render = preview only; upload = render + upload"
+        required: true
+        default: render
+        type: choice
+        options: [render, upload]
+      privacy:
+        description: "private / unlisted / public (ignored when publish_at is set)"
+        default: private
+        type: choice
+        options: [private, unlisted, public]
+      publish_at:
+        description: "Optional scheduled publish time, RFC 3339 (e.g. 2026-12-06T18:00:00+01:00)"
+        required: false
+
+concurrency:
+  group: produce-${{ inputs.episode }}
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Restore generated assets (avoid paying twice)
+        uses: actions/cache@v4
+        with:
+          path: episodes/${{ inputs.episode }}/build
+          key: build-${{ inputs.episode }}-${{ hashFiles(format('episodes/{0}/episode.json', inputs.episode)) }}
+          restore-keys: build-${{ inputs.episode }}-
+      - name: Render
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+        run: python -m pipeline.produce "${{ inputs.episode }}"
+      - name: Upload preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-${{ inputs.episode }}
+          path: episodes/${{ inputs.episode }}/out/*.mp4
+          retention-days: 30
+      - name: Upload to YouTube
+        if: ${{ inputs.action == 'upload' }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          ARGS="--upload-only --privacy ${{ inputs.privacy }}"
+          if [ -n "${{ inputs.publish_at }}" ]; then ARGS="$ARGS --publish-at ${{ inputs.publish_at }}"; fi
+          python -m pipeline.produce "${{ inputs.episode }}" $ARGS

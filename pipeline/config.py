@@ -1,0 +1,43 @@
+"""Shared settings for the Dash 'What If?' pipeline. Secrets come from environment variables."""
+import os
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+EPISODES = ROOT / "episodes"
+ASSETS = ROOT / "assets"
+FONT_FILE = ASSETS / "fonts" / "Inter-ExtraBold.otf"
+FONT_NAME = "Inter ExtraBold"
+CHARACTER_REF = ASSETS / "character" / "dash_reference.png"
+
+WIDTH, HEIGHT, FPS = 1080, 1920, 30
+
+# ElevenLabs
+ELEVENLABS_API_KEY = os.environ.get("ELEVENLABS_API_KEY", "")
+# Default narrator: warm US male narrator from the ElevenLabs premade library ("Brian").
+# Override per episode with "voice_id" or globally with DASH_VOICE_ID.
+VOICE_ID = os.environ.get("DASH_VOICE_ID", "nPczCjzI2devNBz1zQrb")
+TTS_MODEL = os.environ.get("DASH_TTS_MODEL", "eleven_multilingual_v2")
+
+# fal.ai (images + Kling clips). Model ids are configurable because fal versions them.
+FAL_KEY = os.environ.get("FAL_KEY", "")
+FAL_IMAGE_MODEL = os.environ.get("DASH_IMAGE_MODEL", "fal-ai/nano-banana")
+FAL_IMAGE_EDIT_MODEL = os.environ.get("DASH_IMAGE_EDIT_MODEL", "fal-ai/nano-banana/edit")
+FAL_VIDEO_MODEL = os.environ.get("DASH_VIDEO_MODEL", "fal-ai/kling-video/v2.6/pro/image-to-video")
+
+# House style appended to every image prompt so the channel keeps one look.
+STYLE = (
+    "stylized 3D animated film look, soft global illumination, bold readable shapes, "
+    "orange, deep navy blue and white color palette, cinematic vertical 9:16 composition, "
+    "no text, no letters, no watermark, not photorealistic, no gore"
+)
+DASH_DESCRIPTION = (
+    "Dash, a friendly orange crash test dummy with a round head, black-and-yellow crash test "
+    "target markings on the temples, a scratched white helmet and expressive cartoon eyes"
+)
+
+# YouTube
+YT_CLIENT_ID = os.environ.get("YT_CLIENT_ID", "")
+YT_CLIENT_SECRET = os.environ.get("YT_CLIENT_SECRET", "")
+YT_REFRESH_TOKEN = os.environ.get("YT_REFRESH_TOKEN", "")
+YT_CATEGORY = "28"  # Science & Technology
+AI_NOTE = "Made with AI assistance: visuals and narration are AI-generated, facts are researched and sourced below."
