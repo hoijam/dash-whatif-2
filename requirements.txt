@@ -1,2 +1,5 @@
 requests>=2.31
 pillow>=10
+kokoro-onnx>=0.4
+soundfile>=0.12
+numpy>=1.26

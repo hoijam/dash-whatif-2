@@ -12,6 +12,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+import os
+
 from . import config, render, tts, visuals
 
 
@@ -54,7 +56,13 @@ def produce(ep_id: str, dry_run: bool = False) -> Path:
     build = folder / "build"
     build.mkdir(parents=True, exist_ok=True)
     if not (build / "alignment.json").exists():
-        (fake_tts if dry_run else tts.synthesize)(episode, build)
+        if dry_run and os.environ.get("DASH_TTS") != "kokoro":
+            fake_tts(episode, build)
+        elif os.environ.get("DASH_TTS", "kokoro") == "elevenlabs":
+            tts.synthesize(episode, build)
+        else:
+            from . import tts_free
+            tts_free.synthesize(episode, build)
     for i, seg in enumerate(episode["segments"]):
         png = build / f"seg{i:02d}.png"
         if not png.exists():

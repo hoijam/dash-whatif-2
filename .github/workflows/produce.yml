@@ -35,6 +35,17 @@ jobs:
       - name: Install ffmpeg
         run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
       - run: pip install -r requirements.txt
+      - name: Cache free voice model (Kokoro-82M)
+        uses: actions/cache@v4
+        with:
+          path: .models
+          key: kokoro-v1.0
+      - name: Download voice model if missing
+        run: |
+          mkdir -p .models
+          B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -f .models/kokoro-v1.0.onnx ] || curl -sSL -o .models/kokoro-v1.0.onnx $B/kokoro-v1.0.onnx
+          [ -f .models/voices-v1.0.bin ] || curl -sSL -o .models/voices-v1.0.bin $B/voices-v1.0.bin
       - name: Restore generated assets (avoid paying twice)
         uses: actions/cache@v4
         with:
@@ -43,6 +54,8 @@ jobs:
           restore-keys: build-${{ inputs.episode }}-
       - name: Render
         env:
+          DASH_TTS: ${{ vars.DASH_TTS || 'kokoro' }}
+          DASH_KOKORO_VOICE: ${{ vars.DASH_KOKORO_VOICE || 'am_michael' }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
         run: python -m pipeline.produce "${{ inputs.episode }}"

@@ -2,3 +2,4 @@ episodes/*/build/
 episodes/*/out/
 __pycache__/
 .env
+.models/
