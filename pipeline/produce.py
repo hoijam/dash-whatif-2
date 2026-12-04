@@ -69,9 +69,13 @@ def produce(ep_id: str, dry_run: bool = False) -> Path:
             if dry_run:
                 fake_image(i, seg["visual"], png)
             else:
-                visuals.image(seg["visual"], png, with_dash=seg.get("dash", True))
+                gen = visuals.image
+                if config.IMAGE_PROVIDER == "cloudflare":
+                    from . import visuals_free
+                    gen = visuals_free.image
+                gen(seg["visual"], png, with_dash=seg.get("dash", True))
             print(f"image {i+1}/{len(episode['segments'])} done")
-        if seg.get("motion") == "clip" and not dry_run and not (build / f"seg{i:02d}.mp4").exists():
+        if seg.get("motion") == "clip" and config.VIDEO_CLIPS == "kling" and not dry_run and not (build / f"seg{i:02d}.mp4").exists():
             visuals.clip(png, seg.get("clip_prompt", seg["visual"]), build / f"seg{i:02d}.mp4")
             print(f"clip {i+1} done")
     out = folder / "out" / f"{ep_id}.mp4"

@@ -11,7 +11,8 @@ English YouTube Shorts: Dash the crash test dummy tries extreme what-if scenario
 Offline test without API keys: `python -m pipeline.produce <id> --dry-run`.
 
 ## Secrets (GitHub → Settings → Secrets and variables → Actions)
-`FAL_KEY`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (optional: `ELEVENLABS_API_KEY` with repo variable `DASH_TTS=elevenlabs`)
+`CF_ACCOUNT_ID`, `CF_API_TOKEN` (Cloudflare Workers AI, free images), `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
+Optional paid upgrades: `FAL_KEY` (+ variables `DASH_IMAGES=fal`, `DASH_VIDEO=kling`), `ELEVENLABS_API_KEY` (+ `DASH_TTS=elevenlabs`).
 
 Voice: free Kokoro-82M (Apache-2.0), repo variable `DASH_KOKORO_VOICE` picks the voice (default `am_michael`).
 

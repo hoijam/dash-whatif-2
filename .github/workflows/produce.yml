@@ -56,6 +56,10 @@ jobs:
         env:
           DASH_TTS: ${{ vars.DASH_TTS || 'kokoro' }}
           DASH_KOKORO_VOICE: ${{ vars.DASH_KOKORO_VOICE || 'am_michael' }}
+          DASH_IMAGES: ${{ vars.DASH_IMAGES || 'cloudflare' }}
+          DASH_VIDEO: ${{ vars.DASH_VIDEO || 'none' }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
         run: python -m pipeline.produce "${{ inputs.episode }}"

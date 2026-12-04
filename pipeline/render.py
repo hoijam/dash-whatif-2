@@ -137,7 +137,10 @@ def render(episode: dict, build: Path, out: Path):
     for i, (seg, (s, e)) in enumerate(zip(episode["segments"], seg_times)):
         src = build / (f"seg{i:02d}.mp4" if (build / f"seg{i:02d}.mp4").exists() else f"seg{i:02d}.png")
         part = build / f"part{i:02d}.mp4"
-        segment_video(src, seg.get("motion", "zoom_in"), e - s, part)
+        motion = seg.get("motion", "zoom_in")
+        if motion == "clip" and src.suffix == ".png":
+            motion = "zoom_in"  # no AI clip available: animate the still instead
+        segment_video(src, motion, e - s, part)
         parts.append(part)
     (build / "concat.txt").write_text("".join(f"file '{p.name}'\n" for p in parts))
     sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(build / "concat.txt"), "-c", "copy", str(build / "video.mp4")])

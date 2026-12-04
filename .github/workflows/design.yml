@@ -1,0 +1,19 @@
+name: Dash character candidates
+on: workflow_dispatch
+jobs:
+  design:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pillow
+      - env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: python -m pipeline.dash_design
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dash-candidates
+          path: assets/character/candidates/

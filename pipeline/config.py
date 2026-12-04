@@ -18,7 +18,18 @@ ELEVENLABS_API_KEY = os.environ.get("ELEVENLABS_API_KEY", "")
 VOICE_ID = os.environ.get("DASH_VOICE_ID", "nPczCjzI2devNBz1zQrb")
 TTS_MODEL = os.environ.get("DASH_TTS_MODEL", "eleven_multilingual_v2")
 
-# fal.ai (images + Kling clips). Model ids are configurable because fal versions them.
+# Image provider: "cloudflare" (free daily quota, default) or "fal" (paid).
+IMAGE_PROVIDER = os.environ.get("DASH_IMAGES", "cloudflare")
+VIDEO_CLIPS = os.environ.get("DASH_VIDEO", "none")  # "kling" (paid via fal) or "none" (code animation)
+CF_ACCOUNT_ID = os.environ.get("CF_ACCOUNT_ID", "")
+CF_API_TOKEN = os.environ.get("CF_API_TOKEN", "")
+# FLUX.2 [klein] 4B is Apache-2.0 (commercial use OK) and accepts reference images -> consistent Dash.
+CF_EDIT_MODEL = os.environ.get("DASH_CF_EDIT_MODEL", "@cf/black-forest-labs/flux-2-klein-4b")
+# FLUX.1 [schnell] is Apache-2.0 too; text-only fallback.
+CF_TEXT_MODEL = os.environ.get("DASH_CF_TEXT_MODEL", "@cf/black-forest-labs/flux-1-schnell")
+IMG_W, IMG_H = 768, 1344  # ~9:16, upscaled to 1080x1920 in the edit
+
+# fal.ai (optional paid images + Kling clips). Model ids are configurable because fal versions them.
 FAL_KEY = os.environ.get("FAL_KEY", "")
 FAL_IMAGE_MODEL = os.environ.get("DASH_IMAGE_MODEL", "fal-ai/nano-banana")
 FAL_IMAGE_EDIT_MODEL = os.environ.get("DASH_IMAGE_EDIT_MODEL", "fal-ai/nano-banana/edit")
