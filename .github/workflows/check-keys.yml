@@ -1,0 +1,27 @@
+name: Check Cloudflare keys
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, re, json, urllib.request
+          a = os.environ["CF_ACCOUNT_ID"].strip(); t = os.environ["CF_API_TOKEN"].strip()
+          print("account id: length", len(a), "| looks like 32 hex:", bool(re.fullmatch(r"[0-9a-f]{32}", a)))
+          print("token: length", len(t), "| starts with 'Bearer':", t.lower().startswith("bearer"), "| has spaces:", " " in t, "| looks like hex (maybe an ID, not a token):", bool(re.fullmatch(r"[0-9a-f]{32}", t)))
+          print("same value in both:", a == t)
+          def get(url):
+              req = urllib.request.Request(url, headers={"Authorization": "Bearer " + t})
+              try:
+                  with urllib.request.urlopen(req) as r: return r.status, json.load(r)
+              except urllib.error.HTTPError as e: return e.code, json.loads(e.read() or b"{}")
+          for name, url in [("user token verify", "https://api.cloudflare.com/client/v4/user/tokens/verify"),
+                            ("account token verify", f"https://api.cloudflare.com/client/v4/accounts/{a}/tokens/verify"),
+                            ("list AI models", f"https://api.cloudflare.com/client/v4/accounts/{a}/ai/models/search?per_page=1")]:
+              s, j = get(url)
+              print(f"{name}: HTTP {s}, success={j.get('success')}, status={(j.get('result') or {}).get('status') if isinstance(j.get('result'), dict) else ''}, errors={[e.get('message') for e in j.get('errors', [])]}")
+          PY
