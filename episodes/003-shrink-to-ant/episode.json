@@ -1,0 +1,36 @@
+{
+  "id": "003-shrink-to-ant",
+  "status": "draft",
+  "title": "What if you shrank to the size of an ant? 🐜",
+  "hook_text": "DASH SHRINKS TO 1.7 MM",
+  "description": "Dash the crash test dummy shrinks a thousand times. Falls stop hurting, he gets absurdly strong, and a single raindrop becomes his worst enemy. The physics is the square-cube law.",
+  "tags": ["what if", "shrink", "ant size", "square cube law", "physics", "science", "dash", "crash test dummy"],
+  "hashtags": ["#whatif", "#physics", "#science", "#shorts"],
+  "poll": "Next episode: should Dash grow 1 KILOMETER TALL (A) or should Earth's OXYGEN vanish for 5 seconds (B)? Comment A or B!",
+  "sources": [
+    {"title": "J. B. S. Haldane: On Being the Right Size (1926)", "url": "https://www.cs.utexas.edu/~witchel/380L/papers/right-size.html"}
+  ],
+  "segments": [
+    {"text": "What happens if Dash shrinks to the size of an ant? Spoiler: falling becomes totally harmless.",
+     "visual": "tiny Dash standing next to a giant ant on a kitchen table, the ant towering over him, huge coffee mug in the background, dramatic low angle",
+     "motion": "zoom_in"},
+    {"text": "He goes from one point seven meters to one point seven millimeters. That is a thousand times smaller.",
+     "visual": "tiny Dash standing on a giant wooden ruler next to the 2 millimeter mark, enormous blurred kitchen around him",
+     "motion": "zoom_out", "overlay": "1.7 m → 1.7 mm"},
+    {"text": "First, he jumps off the table. Nothing happens. Air resistance depends on surface, weight on volume. A famous biologist wrote that you can drop a mouse down a thousand yard mine shaft, and it walks away.",
+     "visual": "tiny Dash happily floating down from a high kitchen table like a feather, arms spread wide, giant kitchen chairs around",
+     "motion": "pan_right", "overlay": "FALL = HARMLESS"},
+    {"text": "Second: for his size, he is now about a thousand times stronger. That is why ants can lift many times their own weight.",
+     "visual": "tiny Dash proudly lifting a giant sugar cube high above his head with one arm, crumbs scattered around",
+     "motion": "zoom_in", "overlay": "1000× STRONGER PER KG"},
+    {"text": "But here is the twist: one raindrop could finish him. Water clings to tiny bodies, and once he is wet, he might never get free.",
+     "visual": "tiny Dash looking up in shock at a single giant falling water droplet as big as a boulder, about to splash down next to him on a leaf",
+     "motion": "zoom_in", "overlay": "DANGER: ONE DROP"},
+    {"text": "And he would be starving. Tiny warm bodies lose heat fast. A mouse eats about a quarter of its weight every day just to stay warm.",
+     "visual": "tiny Dash hugging a giant bread crumb like a sofa cushion, shivering slightly, a huge cartoon mouse watching him from behind",
+     "motion": "pan_left", "overlay": "MOUSE: 25% OF ITS WEIGHT/DAY"},
+    {"text": "So: super strong, unbreakable, but scared of rain. Next: Dash grows one kilometer tall, or Earth loses its oxygen for five seconds? Comment A or B, because next we find out",
+     "visual": "tiny Dash giving a thumbs up while standing on a giant leaf, one huge raindrop hanging from the leaf tip above him",
+     "motion": "zoom_in"}
+  ]
+}

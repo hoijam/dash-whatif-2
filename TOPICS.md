@@ -1,10 +1,12 @@
 # Topic bank (scored 1–5: curiosity / visual / policy-safe)
 
+Variety rule (Samuel, 2026-12-06): never two episodes of the same pattern in a row (e.g. no "helmet off on planet X" series). Rotate categories: space → scale/body → Earth/physics → technology.
+
 Status: [ ] open · [s] scripted · [p] published
 
 ## Space
 - [p] 001 Helmet off on the Moon (5/5/5)
-- [ ] Helmet off on Mars (5/5/5) – poll option A of 001
+- [x] Helmet off on Mars – scripted as 002, rejected by Samuel (too similar to 001)
 - [ ] Dash falls into Jupiter (5/5/5) – poll option B of 001
 - [ ] Dash stands on the Sun for one second (5/5/5)
 - [ ] Dash falls into a black hole: which part goes first? (5/5/5)
@@ -33,7 +35,7 @@ Status: [ ] open · [s] scripted · [p] published
 - [ ] How long Dash survives in deep space without a suit vs. on the Moon (4/4/4)
 
 ## Technology & scale
-- [ ] Dash shrinks to the size of an ant (5/5/5)
+- [s] 003 Dash shrinks to the size of an ant (5/5/5)
 - [ ] Dash grows to 1 km tall (5/5/5)
 - [ ] All the world's people jump at the same time (5/5/5)
 - [ ] A 1 km asteroid hits the ocean next to Dash (5/5/4 – no casualties shown)
