@@ -11,6 +11,7 @@ on:
         default: render
         type: choice
         options: [render, upload]
+
       privacy:
         description: "private / unlisted / public (ignored when publish_at is set)"
         default: private
@@ -23,10 +24,15 @@ on:
 concurrency:
   group: produce-${{ inputs.episode }}
 
+permissions:
+  contents: write
+
 jobs:
   produce:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -69,8 +75,16 @@ jobs:
           name: preview-${{ inputs.episode }}
           path: episodes/${{ inputs.episode }}/out/*.mp4
           retention-days: 30
-      - name: Upload to YouTube
-        if: ${{ inputs.action == 'upload' }}
+      - name: Publish render as release asset (public link for the Windsor YouTube upload)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="ep-${{ inputs.episode }}"
+          gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$TAG" episodes/${{ inputs.episode }}/out/${{ inputs.episode }}.mp4 \
+            --title "$TAG" --notes "Render for upload; deleted after upload." --prerelease
+      - name: Upload to YouTube directly (fallback, needs Google OAuth secrets)
+        if: ${{ inputs.action == 'upload' && env.YT_REFRESH_TOKEN != '' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
