@@ -1,5 +1,7 @@
 name: Dash character candidates
 on: workflow_dispatch
+permissions:
+  contents: write
 jobs:
   design:
     runs-on: ubuntu-latest
@@ -13,7 +15,7 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: python -m pipeline.dash_design
-      - uses: actions/upload-artifact@v4
-        with:
-          name: dash-candidates
-          path: assets/character/candidates/
+      - name: Push candidates to previews branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: .github/scripts_push_preview.sh assets/character/candidates

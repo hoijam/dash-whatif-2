@@ -69,12 +69,10 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
         run: python -m pipeline.produce "${{ inputs.episode }}"
-      - name: Upload preview
-        uses: actions/upload-artifact@v4
-        with:
-          name: preview-${{ inputs.episode }}
-          path: episodes/${{ inputs.episode }}/out/*.mp4
-          retention-days: 30
+      - name: Push preview to previews branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: .github/scripts_push_preview.sh episodes/${{ inputs.episode }}/out/${{ inputs.episode }}.mp4 episodes/${{ inputs.episode }}/build/alignment.json
       - name: Publish render as release asset (public link for the Windsor YouTube upload)
         env:
           GH_TOKEN: ${{ github.token }}
