@@ -1,0 +1,37 @@
+{
+  "id": "004-hole-through-earth",
+  "status": "draft",
+  "title": "What if you jumped into a hole through the Earth? 🌍",
+  "hook_text": "JUMP THROUGH THE EARTH?",
+  "description": "Dash the crash test dummy drills a tunnel straight through the planet and jumps in. How fast does he get, how hot is the core, and how long until he pops out on the other side?",
+  "tags": ["what if", "hole through earth", "gravity", "earth core", "physics", "science", "dash", "crash test dummy"],
+  "hashtags": ["#whatif", "#physics", "#science", "#shorts"],
+  "poll": "Next episode: should Dash drive a car at the SPEED OF SOUND (A) or should the INTERNET shut down worldwide for 24 hours (B)? Comment A or B!",
+  "sources": [
+    {"title": "Live Science: How Long Would It Take to Fall Through the Earth? (Klotz, American Journal of Physics)", "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html"},
+    {"title": "Live Science: Earth's Core 1,000 Degrees Hotter Than Expected", "url": "https://www.livescience.com/29054-earth-core-hotter.html"}
+  ],
+  "segments": [
+    {"text": "What happens if Dash drills a hole straight through the Earth and jumps in? Spoiler: he pops out on the other side in about thirty eight minutes.",
+     "visual": "Dash standing at the edge of a perfectly round dark tunnel drilled into green grass, peeking down into the endless hole, giant drilling machine behind him",
+     "motion": "zoom_in"},
+    {"text": "The tunnel is almost thirteen thousand kilometers long. Rule number one: pump out all the air. Otherwise air resistance slows him down, and he ends up stuck in the middle.",
+     "visual": "cutaway cross-section of planet Earth showing a straight glowing tunnel from one side to the other, tiny Dash at the top entrance",
+     "motion": "zoom_out", "overlay": "12,742 KM"},
+    {"text": "Then he falls. Faster and faster. In the middle of the Earth he hits more than eight kilometers per second. That is over seventeen thousand miles per hour.",
+     "visual": "Dash falling feet first down a glowing tunnel at extreme speed, motion streaks of light rushing past, his cheeks flapping from the speed",
+     "motion": "zoom_in", "overlay": "8 KM/S = 17,895 MPH"},
+    {"text": "At the center he shoots past the core. It is around six thousand degrees Celsius, about as hot as the surface of the Sun. This tunnel had better be very well insulated.",
+     "visual": "Dash zooming through a transparent tunnel tube passing the glowing orange-white molten core of the Earth, sweating comically",
+     "motion": "pan_right", "overlay": "CORE: ~6,000 °C"},
+    {"text": "After the center, gravity starts pulling him back. He slows down exactly as much as he sped up, and drifts gently up to the surface on the other side.",
+     "visual": "Dash floating slowly upward near the exit of the tunnel, relaxed, arms spread, sunlight shining down from the opening above him",
+     "motion": "zoom_out", "overlay": "SPEED → 0"},
+    {"text": "Total trip: thirty eight minutes and eleven seconds. Scientists used to say forty two minutes, until they added the Earth's real density.",
+     "visual": "Dash popping his head out of a round hole in a sandy beach on the other side of the world, a giant cartoon stopwatch hovering next to him",
+     "motion": "zoom_in", "overlay": "38 MIN 11 S"},
+    {"text": "The twist: if Dash does not grab the edge, he falls back and swings forever, like a cosmic yo yo. Next: Dash drives a car at the speed of sound, or the internet shuts down for a day? Comment A or B, because next we find out",
+     "visual": "Dash giving a thumbs up while hanging on to the edge of the tunnel opening, a giant yo-yo floating in the sky above him",
+     "motion": "zoom_in"}
+  ]
+}
