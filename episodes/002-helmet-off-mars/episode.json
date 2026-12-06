@@ -1,0 +1,38 @@
+{
+  "id": "002-helmet-off-mars",
+  "status": "draft",
+  "title": "Helmet off on Mars: does the air save you? 🔴",
+  "hook_text": "HELMET OFF ON MARS?",
+  "description": "Mars has an atmosphere, so taking your helmet off there should be fine, right? Dash the crash test dummy finds out why Martian air is basically a fake.",
+  "tags": ["what if", "mars", "space", "atmosphere", "science", "astronaut", "dash", "crash test dummy"],
+  "hashtags": ["#whatif", "#mars", "#science", "#shorts"],
+  "poll": "Next episode: should Dash fall into JUPITER (A) or stand on the SUN (B)? Comment A or B!",
+  "sources": [
+    {"title": "NASA JPL: Mars at a Glance", "url": "https://www.jpl.nasa.gov/news/press_kits/insight/launch/facts/mars-at-a-glance"},
+    {"title": "Space.com: 'The Martian' Dust Storm Would Actually Be a Breeze", "url": "https://www.space.com/30663-the-martian-dust-storms-a-breeze.html"},
+    {"title": "Aerospaceweb: Human Exposure to the Vacuum of Space", "url": "https://aerospaceweb.org/question/atmosphere/q0291.shtml"}
+  ],
+  "segments": [
+    {"text": "What happens if Dash takes off his helmet on Mars? Mars has air, so he is fine, right? Not even close.",
+     "visual": "Dash standing on rusty red Martian sand dunes under a butterscotch-colored sky, both hands lifting his helmet off with a confident grin",
+     "motion": "zoom_in"},
+    {"text": "Martian air is less than one percent as thick as ours. Second zero: the air in his lungs rushes out, just like on the Moon.",
+     "visual": "Dash on Mars with his helmet floating beside him, a thin wisp of vapor leaving his mouth, red rocky landscape behind",
+     "motion": "pan_right", "overlay": "AIR: <1% OF EARTH"},
+    {"text": "And what is left is ninety five percent carbon dioxide. Even if it were thick, he could not breathe it.",
+     "visual": "Dash surrounded by big floating cartoon molecules of carbon dioxide drifting over the red Martian desert, puzzled expression",
+     "motion": "zoom_out", "overlay": "95% CO2"},
+    {"text": "Around second fifteen: lights out. On Mars, the timer is almost the same as in empty space.",
+     "visual": "Dash slowly sitting down on a red Martian rock with sleepy half-closed eyes, dust drifting around him",
+     "motion": "zoom_in", "overlay": "~15 s TO BLACKOUT"},
+    {"text": "Then there is the cold: minus fifty three degrees Celsius on average. But thin air steals heat slowly, so the cold is not what gets him first.",
+     "visual": "Dash lying on frosty red Martian ground with a thin layer of frost on his helmet, a giant cartoon thermometer stuck in the sand next to him showing freezing cold",
+     "motion": "pan_left", "overlay": "-53 °C AVERAGE"},
+    {"text": "Bonus twist: a sixty mile per hour Martian dust storm would only feel like a six mile per hour breeze, because the air is so thin.",
+     "visual": "a huge towering Martian dust storm wall approaching Dash, who stands relaxed with his arms crossed, only his scarf gently fluttering",
+     "motion": "zoom_out", "overlay": "60 MPH FEELS LIKE 6"},
+    {"text": "So Martian air is basically a fake. Next: Dash falls into Jupiter, or Dash stands on the Sun? Comment A or B, because next we find out",
+     "visual": "Dash back in his helmet giving a thumbs up on Mars, a giant striped Jupiter on the left and the blazing Sun on the right in the sky",
+     "motion": "zoom_in"}
+  ]
+}
