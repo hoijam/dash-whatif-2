@@ -74,8 +74,8 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Caption,{config.FONT_NAME},92,&H001A7AFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,640,1
-Style: Badge,{config.FONT_NAME},96,&H00FFFFFF,&H00FFFFFF,&H001A7AFF,&H001A7AFF,0,0,0,0,100,100,0,0,3,22,0,8,80,80,300,1
-Style: Hook,{config.FONT_NAME},78,&H00FFFFFF,&H00FFFFFF,&H003F1E0B,&H003F1E0B,0,0,0,0,100,100,0,0,3,20,0,8,70,70,170,1
+Style: Badge,{config.FONT_NAME},96,&H00FFFFFF,&H00FFFFFF,&H001A7AFF,&H001A7AFF,0,0,0,0,100,100,0,0,3,22,0,8,80,80,130,1
+Style: Hook,{config.FONT_NAME},78,&H00FFFFFF,&H00FFFFFF,&H003F1E0B,&H003F1E0B,0,0,0,0,100,100,0,0,3,20,0,8,70,70,130,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
