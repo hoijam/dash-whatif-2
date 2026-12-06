@@ -3,7 +3,7 @@
 Status: [ ] open · [s] scripted · [p] published
 
 ## Space
-- [s] 001 Helmet off on the Moon (5/5/5)
+- [p] 001 Helmet off on the Moon (5/5/5)
 - [ ] Helmet off on Mars (5/5/5) – poll option A of 001
 - [ ] Dash falls into Jupiter (5/5/5) – poll option B of 001
 - [ ] Dash stands on the Sun for one second (5/5/5)
