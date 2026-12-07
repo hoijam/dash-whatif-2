@@ -17,7 +17,7 @@ Status: [ ] open · [s] scripted · [p] published
 - [ ] Dash throws a baseball at the speed of light (5/5/5)
 
 ## Earth & physics
-- [s] 004 Dash drills a tunnel through the Earth and jumps in (5/5/5)
+- [p] 004 Dash drills a tunnel through the Earth and jumps in (5/5/5)
 - [ ] Dash falls from the edge of space (Felix Baumgartner-style, no real person shown) (5/5/4)
 - [ ] All ice on Earth melts at once: where's the new coast? (5/5/5)
 - [ ] Dash stands at the bottom of the Mariana Trench (5/5/5)
