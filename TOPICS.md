@@ -40,4 +40,4 @@ Status: [ ] open · [s] scripted · [p] published
 - [ ] All the world's people jump at the same time (5/5/5)
 - [ ] A 1 km asteroid hits the ocean next to Dash (5/5/4 – no casualties shown)
 - [ ] The internet switches off worldwide for 24 hours (5/3/5)
-- [ ] Dash drives a car at Mach 1 (4/5/5)
+- [s] 005 Dash drives a car at Mach 1 (4/5/5)

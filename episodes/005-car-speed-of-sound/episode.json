@@ -1,0 +1,37 @@
+{
+  "id": "005-car-speed-of-sound",
+  "status": "draft",
+  "title": "What if you drove a car at the speed of sound? 🚀",
+  "hook_text": "CAR AT THE SPEED OF SOUND?",
+  "description": "Dash the crash test dummy tries to drive faster than sound. Why a normal car has no chance, and how the only car that ever did it pulled it off.",
+  "tags": ["what if", "speed of sound", "supersonic car", "thrustssc", "land speed record", "physics", "dash", "crash test dummy"],
+  "hashtags": ["#whatif", "#cars", "#science", "#shorts"],
+  "poll": "Next episode: should the INTERNET shut down worldwide for 24 hours (A) or should Earth's OXYGEN vanish for 5 seconds (B)? Comment A or B!",
+  "sources": [
+    {"title": "ASME Landmark #256: ThrustSSC Supersonic Car", "url": "https://www.asme.org/About-ASME/Engineering-History/Landmarks/256-Thrust-SSC-Supersonic-Car"},
+    {"title": "SlashGear: 13 Fascinating Facts About The Thrust SSC", "url": "https://www.slashgear.com/1187070/13-fascinating-facts-about-the-thrust-ssc-the-worlds-fastest-land-vehicle"}
+  ],
+  "segments": [
+    {"text": "What happens if Dash tries to drive a car at the speed of sound? Spoiler: his family car would need almost two thousand times its power.",
+     "visual": "Dash sitting behind the wheel of a small orange family car on an empty desert highway, determined face, heat haze on the horizon",
+     "motion": "zoom_in"},
+    {"text": "The speed of sound near the ground is about twelve hundred thirty five kilometers per hour. That is twelve times faster than highway speed.",
+     "visual": "Dash's small car on a long straight desert road next to a giant road sign showing a speed limit, sound waves drawn as glowing rings in the air",
+     "motion": "pan_right", "overlay": "MACH 1 ≈ 1,235 KM/H"},
+    {"text": "Problem one: air. The power needed to push through air grows with speed cubed. Twelve times faster means about eighteen hundred times more power.",
+     "visual": "Dash's small car straining against a visible wall of swirling wind, the car's hood steaming, Dash gripping the wheel with gritted teeth",
+     "motion": "zoom_in", "overlay": "12× SPEED = 1,800× POWER"},
+    {"text": "So a normal car is hopeless. The only car that ever did it, ThrustSSC, used two fighter jet engines with over forty four thousand pounds of thrust.",
+     "visual": "Dash standing proudly next to a long black supersonic jet car with two huge jet engines on its sides, parked on a flat white dry lake bed",
+     "motion": "pan_left", "overlay": "2 JET ENGINES"},
+    {"text": "In nineteen ninety seven, on a dry lake in the Nevada desert, it hit seven hundred sixty three miles per hour. Mach one point zero two.",
+     "visual": "a long black jet car racing across a flat white desert lake bed at extreme speed, a huge dust trail behind it and a visible cone shaped shock wave in the air",
+     "motion": "zoom_out", "overlay": "763 MPH · MACH 1.02"},
+    {"text": "The twist: fuel. It averaged around zero point four miles per gallon. And when it broke the sound barrier, a sonic boom rolled across the desert.",
+     "visual": "Dash covering his ears with a shocked face as a giant cartoon sonic boom ring explodes across the desert behind him, a tiny fuel gauge pointing to empty",
+     "motion": "zoom_in", "overlay": "0.4 MPG"},
+    {"text": "So Dash needs jet engines, a desert, and a lot of fuel money. Next: the internet shuts down for a day, or Earth loses its oxygen for five seconds? Comment A or B, because next we find out",
+     "visual": "Dash giving a thumbs up while leaning on a sleek black jet car in the desert at sunset",
+     "motion": "zoom_in"}
+  ]
+}
