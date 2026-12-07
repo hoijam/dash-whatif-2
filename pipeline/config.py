@@ -39,7 +39,7 @@ FAL_VIDEO_MODEL = os.environ.get("DASH_VIDEO_MODEL", "fal-ai/kling-video/v2.6/pr
 STYLE = (
     "stylized 3D animated film look, soft global illumination, bold readable shapes, "
     "orange, deep navy blue and white color palette, cinematic vertical 9:16 composition, "
-    "no text, no letters, no watermark, not photorealistic, no gore"
+    "no text, no letters, no watermark, no brand logos, unbranded generic vehicles and products, not photorealistic, no gore"
 )
 DASH_DESCRIPTION = (
     "Dash, a friendly orange crash test dummy with a round head, black-and-yellow crash test "

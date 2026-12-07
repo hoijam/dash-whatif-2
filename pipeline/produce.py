@@ -65,6 +65,8 @@ def produce(ep_id: str, dry_run: bool = False) -> Path:
             tts_free.synthesize(episode, build)
     for i, seg in enumerate(episode["segments"]):
         png = build / f"seg{i:02d}.png"
+        if seg.get("regen") and not dry_run:
+            png.unlink(missing_ok=True)
         if not png.exists():
             if dry_run:
                 fake_image(i, seg["visual"], png)
