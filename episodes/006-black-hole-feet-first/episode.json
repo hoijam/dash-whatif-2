@@ -1,6 +1,6 @@
 {
   "id": "006-black-hole-feet-first",
-  "status": "scripted",
+  "status": "published",
   "title": "What if you fell into a black hole feet first? 🕳️",
   "hook_text": "FALLING INTO A BLACK HOLE?",
   "description": "Dash the crash test dummy falls into a black hole feet first. Which part of him goes first, and why a GIANT black hole is actually the gentler one.",
@@ -35,8 +35,7 @@
     {
       "text": "What happens if Dash falls into a black hole feet first? Spoiler: his feet and his head would not arrive together.",
       "visual": "Dash floating weightless in deep space, tumbling diagonally with feet pointing toward a huge black hole with a glowing orange swirling disk, arms flailing, surprised face, no ground, no floor",
-      "motion": "zoom_in",
-      "regen": true
+      "motion": "zoom_in"
     },
     {
       "text": "Gravity gets stronger the closer you are. So near a black hole, Dash's feet are pulled much harder than his head.",
@@ -48,15 +47,13 @@
       "text": "Near a small black hole, about ten times the Sun's mass, that difference is millions of times Earth's gravity. Dash gets stretched like a noodle.",
       "visual": "extremely tall and skinny elongated cartoon Dash, his body stretched ten times longer like soft taffy, floating diagonally in starry space, funny surprised face, small black hole with orange glowing ring behind him, no ground, no floor",
       "motion": "zoom_in",
-      "overlay": "MILLIONS OF G",
-      "regen": true
+      "overlay": "MILLIONS OF G"
     },
     {
       "text": "Scientists really call this spaghettification. And with small black holes, it happens before you even reach the edge.",
       "visual": "Dash floating weightless in starry outer space holding a fork with spaghetti, a black hole with a glowing orange swirl behind him, no ground, no floor, no table",
       "motion": "pan_left",
-      "overlay": "SPAGHETTIFICATION",
-      "regen": true
+      "overlay": "SPAGHETTIFICATION"
     },
     {
       "text": "Now the twist. The black hole in the middle of our galaxy weighs about four million Suns, and its edge is so far out that the stretch there is tiny.",
@@ -75,5 +72,6 @@
       "visual": "Dash giving a thumbs up in his spacesuit floating in front of a giant black hole with a glowing golden ring, stars all around",
       "motion": "zoom_in"
     }
-  ]
+  ],
+  "youtube_id": "QlevrNcuZPQ"
 }
