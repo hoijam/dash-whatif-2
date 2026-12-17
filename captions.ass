@@ -1,0 +1,72 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter ExtraBold,92,&H001A7AFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,640,1
+Style: Badge,Inter ExtraBold,96,&H00FFFFFF,&H00FFFFFF,&H001A7AFF,&H001A7AFF,0,0,0,0,100,100,0,0,3,22,0,8,80,80,130,1
+Style: Hook,Inter ExtraBold,78,&H00FFFFFF,&H00FFFFFF,&H003F1E0B,&H003F1E0B,0,0,0,0,100,100,0,0,3,20,0,8,70,70,130,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.08,0:00:00.70,Caption,,0,0,0,,{\fad(40,0)}{\kf21}WHAT {\kf11}IF {\kf16}YOU
+Dialogue: 1,0:00:00.65,0:00:01.48,Caption,,0,0,0,,{\fad(40,0)}{\kf26}NEVER {\kf26}SLEPT {\kf16}FOR
+Dialogue: 1,0:00:01.43,0:00:02.18,Caption,,0,0,0,,{\fad(40,0)}{\kf32}ELEVEN {\kf32}DAYS?
+Dialogue: 1,0:00:02.40,0:00:03.13,Caption,,0,0,0,,{\fad(40,0)}{\kf11}BY {\kf16}THE {\kf32}END,
+Dialogue: 1,0:00:03.08,0:00:03.86,Caption,,0,0,0,,{\fad(40,0)}{\kf16}YOU {\kf27}CAN'T {\kf21}EVEN
+Dialogue: 1,0:00:03.81,0:00:04.65,Caption,,0,0,0,,{\fad(40,0)}{\kf27}COUNT {\kf21}DOWN {\kf21}FROM
+Dialogue: 1,0:00:04.60,0:00:05.35,Caption,,0,0,0,,{\fad(40,0)}{\kf16}ONE {\kf48}HUNDRED.
+Dialogue: 1,0:00:05.74,0:00:06.97,Caption,,0,0,0,,{\fad(40,0)}{\kf22}THIS {\kf33}REALLY {\kf55}HAPPENED.
+Dialogue: 1,0:00:07.15,0:00:07.92,Caption,,0,0,0,,{\fad(40,0)}{\kf14}IN {\kf50}1964,
+Dialogue: 1,0:00:07.88,0:00:09.83,Caption,,0,0,0,,{\fad(40,0)}{\kf7}A {\kf129}SEVENTEEN-YEAR-OLD {\kf43}STAYED
+Dialogue: 1,0:00:09.79,0:00:10.75,Caption,,0,0,0,,{\fad(40,0)}{\kf36}AWAKE {\kf21}FOR {\kf21}TWO
+Dialogue: 1,0:00:10.71,0:00:12.66,Caption,,0,0,0,,{\fad(40,0)}{\kf50}HUNDRED {\kf71}SIXTY-FOUR {\kf57}HOURS,
+Dialogue: 1,0:00:12.62,0:00:13.57,Caption,,0,0,0,,{\fad(40,0)}{\kf36}WHILE {\kf7}A {\kf36}SLEEP
+Dialogue: 1,0:00:13.54,0:00:15.20,Caption,,0,0,0,,{\fad(40,0)}{\kf64}SCIENTIST {\kf50}WATCHED {\kf36}HIM.
+Dialogue: 1,0:00:15.60,0:00:16.96,Caption,,0,0,0,,{\fad(40,0)}{\kf33}AFTER {\kf27}ONLY {\kf60}SEVENTEEN
+Dialogue: 1,0:00:16.92,0:00:18.09,Caption,,0,0,0,,{\fad(40,0)}{\kf13}TO {\kf53}NINETEEN {\kf33}HOURS
+Dialogue: 1,0:00:18.05,0:00:18.66,Caption,,0,0,0,,{\fad(40,0)}{\kf53}AWAKE,
+Dialogue: 1,0:00:18.62,0:00:19.38,Caption,,0,0,0,,{\fad(40,0)}{\kf40}PEOPLE {\kf13}IN {\kf7}A
+Dialogue: 1,0:00:19.34,0:00:20.37,Caption,,0,0,0,,{\fad(40,0)}{\kf33}STUDY {\kf40}TESTED {\kf13}AS
+Dialogue: 1,0:00:20.33,0:00:21.42,Caption,,0,0,0,,{\fad(40,0)}{\kf33}BADLY {\kf13}AS {\kf47}SOMEONE
+Dialogue: 1,0:00:21.38,0:00:22.41,Caption,,0,0,0,,{\fad(40,0)}{\kf27}WITH {\kf47}ALCOHOL {\kf13}IN
+Dialogue: 1,0:00:22.37,0:00:23.29,Caption,,0,0,0,,{\fad(40,0)}{\kf33}THEIR {\kf47}BLOOD.
+Dialogue: 1,0:00:23.69,0:00:24.60,Caption,,0,0,0,,{\fad(40,0)}{\kf12}BY {\kf18}DAY {\kf47}THREE:
+Dialogue: 1,0:00:24.55,0:00:25.16,Caption,,0,0,0,,{\fad(40,0)}{\kf53}NAUSEA,
+Dialogue: 1,0:00:25.11,0:00:25.96,Caption,,0,0,0,,{\fad(40,0)}{\kf18}AND {\kf18}HIS {\kf35}MEMORY
+Dialogue: 1,0:00:25.92,0:00:27.03,Caption,,0,0,0,,{\fad(40,0)}{\kf41}STARTED {\kf58}SLIPPING.
+Dialogue: 1,0:00:27.43,0:00:28.46,Caption,,0,0,0,,{\fad(40,0)}{\kf13}BY {\kf19}DAY {\kf56}ELEVEN:
+Dialogue: 1,0:00:28.42,0:00:29.35,Caption,,0,0,0,,{\fad(40,0)}{\kf25}MOOD {\kf56}SWINGS,
+Dialogue: 1,0:00:29.31,0:00:30.07,Caption,,0,0,0,,{\fad(40,0)}{\kf69}PARANOIA,
+Dialogue: 1,0:00:30.03,0:00:31.40,Caption,,0,0,0,,{\fad(40,0)}{\kf25}EVEN {\kf100}HALLUCINATIONS.
+Dialogue: 1,0:00:31.80,0:00:32.84,Caption,,0,0,0,,{\fad(40,0)}{\kf30}ASKED {\kf12}TO {\kf47}SUBTRACT
+Dialogue: 1,0:00:32.79,0:00:33.65,Caption,,0,0,0,,{\fad(40,0)}{\kf30}SEVEN {\kf24}FROM {\kf18}ONE
+Dialogue: 1,0:00:33.61,0:00:34.28,Caption,,0,0,0,,{\fad(40,0)}{\kf59}HUNDRED,
+Dialogue: 1,0:00:34.24,0:00:35.33,Caption,,0,0,0,,{\fad(40,0)}{\kf30}AGAIN {\kf18}AND {\kf47}AGAIN,
+Dialogue: 1,0:00:35.29,0:00:36.09,Caption,,0,0,0,,{\fad(40,0)}{\kf12}HE {\kf41}STOPPED {\kf12}AT
+Dialogue: 1,0:00:36.04,0:00:37.32,Caption,,0,0,0,,{\fad(40,0)}{\kf59}SIXTY-FIVE {\kf18}AND {\kf35}FORGOT
+Dialogue: 1,0:00:37.27,0:00:37.95,Caption,,0,0,0,,{\fad(40,0)}{\kf24}WHAT {\kf12}HE {\kf18}WAS
+Dialogue: 1,0:00:37.91,0:00:38.40,Caption,,0,0,0,,{\fad(40,0)}{\kf41}DOING.
+Dialogue: 1,0:00:38.80,0:00:39.54,Caption,,0,0,0,,{\fad(40,0)}{\kf21}THEN {\kf11}HE {\kf27}SLEPT
+Dialogue: 1,0:00:39.49,0:00:40.49,Caption,,0,0,0,,{\fad(40,0)}{\kf43}FOURTEEN {\kf27}HOURS {\kf16}AND
+Dialogue: 1,0:00:40.44,0:00:41.52,Caption,,0,0,0,,{\fad(40,0)}{\kf48}FORTY-SIX {\kf48}MINUTES.
+Dialogue: 1,0:00:41.74,0:00:42.58,Caption,,0,0,0,,{\fad(40,0)}{\kf28}YEARS {\kf44}LATER,
+Dialogue: 1,0:00:42.53,0:00:44.01,Caption,,0,0,0,,{\fad(40,0)}{\kf44}GUINNESS {\kf39}STOPPED {\kf50}ACCEPTING
+Dialogue: 1,0:00:43.96,0:00:45.16,Caption,,0,0,0,,{\fad(40,0)}{\kf28}SLEEP {\kf39}RECORDS {\kf39}BECAUSE
+Dialogue: 1,0:00:45.12,0:00:45.82,Caption,,0,0,0,,{\fad(40,0)}{\kf22}THEY {\kf17}ARE {\kf17}TOO
+Dialogue: 1,0:00:45.77,0:00:46.46,Caption,,0,0,0,,{\fad(40,0)}{\kf61}DANGEROUS.
+Dialogue: 1,0:00:46.86,0:00:47.99,Caption,,0,0,0,,{\fad(40,0)}{\kf42}GUINNESS {\kf36}DOESN'T {\kf21}EVEN
+Dialogue: 1,0:00:47.94,0:00:48.92,Caption,,0,0,0,,{\fad(40,0)}{\kf26}TRACK {\kf10}IT {\kf47}ANYMORE.
+Dialogue: 1,0:00:49.14,0:00:49.49,Caption,,0,0,0,,{\fad(40,0)}{\kf27}SO,
+Dialogue: 1,0:00:49.44,0:00:50.22,Caption,,0,0,0,,{\fad(40,0)}{\kf27}COULD {\kf16}YOU {\kf21}LAST
+Dialogue: 1,0:00:50.18,0:00:50.96,Caption,,0,0,0,,{\fad(40,0)}{\kf21}JUST {\kf16}ONE {\kf27}DAY?
+Dialogue: 2,0:00:05.89,0:00:15.60,Badge,,0,0,0,,{\fad(150,100)}1964 · AGE 17
+Dialogue: 2,0:00:15.75,0:00:23.69,Badge,,0,0,0,,{\fad(150,100)}LIKE 0.05% ALCOHOL
+Dialogue: 2,0:00:23.84,0:00:27.43,Badge,,0,0,0,,{\fad(150,100)}DAY 3
+Dialogue: 2,0:00:27.58,0:00:31.80,Badge,,0,0,0,,{\fad(150,100)}DAY 11
+Dialogue: 2,0:00:31.95,0:00:38.80,Badge,,0,0,0,,{\fad(150,100)}100, 93, 86... 65?
+Dialogue: 2,0:00:38.95,0:00:46.86,Badge,,0,0,0,,{\fad(150,100)}14 H 46 MIN
+Dialogue: 3,0:00:00.00,0:00:03.00,Hook,,0,0,0,,264 HOURS AWAKE
