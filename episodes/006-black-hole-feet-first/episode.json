@@ -35,42 +35,97 @@
     {
       "text": "What happens if Dash falls into a black hole feet first? Spoiler: his feet and his head would not arrive together.",
       "visual": "Dash floating weightless in deep space, tumbling diagonally with feet pointing toward a huge black hole with a glowing orange swirling disk, arms flailing, surprised face, no ground, no floor",
-      "motion": "zoom_in"
+      "motion": "zoom_in",
+      "dash_action": "tumble",
+      "camera": "push_in",
+      "fx": [
+        "swirl",
+        "stars",
+        "infall",
+        "speed_lines",
+        "dust"
+      ]
     },
     {
       "text": "Gravity gets stronger the closer you are. So near a black hole, Dash's feet are pulled much harder than his head.",
       "visual": "Dash in space with glowing arrows pulling on his boots, a dark black hole below him with a bright orange ring of light, Dash looking down nervously",
       "motion": "pan_right",
-      "overlay": "FEET PULLED HARDER"
+      "overlay": "FEET PULLED HARDER",
+      "dash_action": "shake",
+      "camera": "pan_right",
+      "fx": [
+        "stars",
+        "dust",
+        "shake"
+      ]
     },
     {
       "text": "Near a small black hole, about ten times the Sun's mass, that difference is millions of times Earth's gravity. Dash gets stretched like a noodle.",
       "visual": "extremely tall and skinny elongated cartoon Dash, his body stretched ten times longer like soft taffy, floating diagonally in starry space, funny surprised face, small black hole with orange glowing ring behind him, no ground, no floor",
       "motion": "zoom_in",
-      "overlay": "MILLIONS OF G"
+      "overlay": "MILLIONS OF G",
+      "dash_action": "stretch",
+      "camera": "push_in",
+      "fx": [
+        "swirl",
+        "infall",
+        "stars",
+        "dust"
+      ]
     },
     {
       "text": "Scientists really call this spaghettification. And with small black holes, it happens before you even reach the edge.",
       "visual": "Dash floating weightless in starry outer space holding a fork with spaghetti, a black hole with a glowing orange swirl behind him, no ground, no floor, no table",
       "motion": "pan_left",
-      "overlay": "SPAGHETTIFICATION"
+      "overlay": "SPAGHETTIFICATION",
+      "dash_action": "float",
+      "camera": "orbit",
+      "fx": [
+        "swirl",
+        "stars",
+        "dust"
+      ]
     },
     {
       "text": "Now the twist. The black hole in the middle of our galaxy weighs about four million Suns, and its edge is so far out that the stretch there is tiny.",
       "visual": "a gigantic supermassive black hole at the center of a galaxy, enormous glowing orange and gold ring, tiny Dash floating in front of it for scale",
       "motion": "zoom_out",
-      "overlay": "4 MILLION SUNS"
+      "overlay": "4 MILLION SUNS",
+      "dash_action": "float",
+      "camera": "pull_out",
+      "fx": [
+        "swirl",
+        "infall",
+        "stars",
+        "glow"
+      ]
     },
     {
       "text": "At that edge, the pull between Dash's feet and head is less than a thousandth of Earth's gravity. He would float right through without feeling a thing.",
       "visual": "Dash calmly floating in his spacesuit with a relaxed smile, giving a small wave, as he drifts toward a huge dark black hole ring glowing gold",
       "motion": "zoom_in",
-      "overlay": "< 0.001 G"
+      "overlay": "< 0.001 G",
+      "dash_action": "drift_away",
+      "camera": "push_in",
+      "fx": [
+        "swirl",
+        "infall",
+        "stars",
+        "dust"
+      ]
     },
     {
       "text": "So the bigger the black hole, the gentler the way in. But nobody, not even light, ever comes back out. Next: Earth stops spinning for one second, or Dash grows one kilometer tall? Comment A or B!",
       "visual": "Dash giving a thumbs up in his spacesuit floating in front of a giant black hole with a glowing golden ring, stars all around",
-      "motion": "zoom_in"
+      "motion": "zoom_in",
+      "dash_action": "bounce",
+      "camera": "orbit",
+      "fx": [
+        "swirl",
+        "stars",
+        "dust",
+        "glow"
+      ]
     }
   ],
   "youtube_id": "QlevrNcuZPQ"
