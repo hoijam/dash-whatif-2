@@ -20,6 +20,8 @@ TTS_MODEL = os.environ.get("DASH_TTS_MODEL", "eleven_multilingual_v2")
 
 # Image provider: "cloudflare" (free daily quota, default) or "fal" (paid).
 IMAGE_PROVIDER = os.environ.get("DASH_IMAGES", "cloudflare")
+# "layers" = Dash cut out and animated over a clean background plate (free, CPU); "kenburns" = old zoom/pan on stills
+ANIMATION = os.environ.get("DASH_ANIMATION", "layers")
 VIDEO_CLIPS = os.environ.get("DASH_VIDEO", "none")  # "kling" (paid via fal) or "none" (code animation)
 CF_ACCOUNT_ID = os.environ.get("CF_ACCOUNT_ID", "").strip()
 CF_API_TOKEN = os.environ.get("CF_API_TOKEN", "").strip()
@@ -43,7 +45,10 @@ STYLE = (
 )
 DASH_DESCRIPTION = (
     "Dash, a friendly orange crash test dummy with a round head, black-and-yellow crash test "
-    "target markings on the temples, a scratched white helmet and expressive cartoon eyes"
+    "target markings on the temples, a scratched white helmet and expressive cartoon eyes, "
+    "bright orange glossy plastic skin (never brown, never green), navy blue sleeveless bodysuit with round orange "
+    "knee joints, always wearing his white helmet and never any other clothes, normal cartoon eyes, "
+    "brightly lit by a warm key light so he stands out clearly from the background"
 )
 
 # YouTube
@@ -51,4 +56,4 @@ YT_CLIENT_ID = os.environ.get("YT_CLIENT_ID", "").strip()
 YT_CLIENT_SECRET = os.environ.get("YT_CLIENT_SECRET", "").strip()
 YT_REFRESH_TOKEN = os.environ.get("YT_REFRESH_TOKEN", "").strip()
 YT_CATEGORY = "28"  # Science & Technology
-AI_NOTE = "Made with AI assistance: visuals and narration are AI-generated, facts are researched and sourced below."
+AI_NOTE = "Made with AI assistance: visuals and narration are AI-generated, facts are researched and sourced above."

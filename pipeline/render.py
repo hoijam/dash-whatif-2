@@ -134,7 +134,22 @@ def render(episode: dict, build: Path, out: Path):
     seg_times = [(seg_starts[i], seg_starts[i + 1] if i + 1 < len(seg_starts) else total) for i in range(len(seg_starts))]
 
     parts = []
+    env = None
     for i, (seg, (s, e)) in enumerate(zip(episode["segments"], seg_times)):
+        dash, plate = build / f"seg{i:02d}_dash.png", build / f"seg{i:02d}_plate.png"
+        use_layers = config.ANIMATION == "layers" and not (build / f"seg{i:02d}.mp4").exists()
+        if use_layers and not (dash.exists() and plate.exists()):
+            dash, plate = None, build / f"seg{i:02d}.png"  # no Dash in this shot: animate the scene itself
+        if use_layers and plate.exists():
+            from . import animate
+            if env is None:
+                env = animate.voice_envelope(narration, total)
+            part = build / f"part{i:02d}.mp4"
+            animate.segment(dash, plate, seg, e - s, part, env=env, env_offset=int(round(s * FPS)), seed=i * 17 + 3,
+                            punch_at=0.15 if seg.get("overlay") else None)
+            parts.append(part)
+            print(f"animated segment {i+1}/{len(episode['segments'])}")
+            continue
         src = build / (f"seg{i:02d}.mp4" if (build / f"seg{i:02d}.mp4").exists() else f"seg{i:02d}.png")
         part = build / f"part{i:02d}.mp4"
         motion = seg.get("motion", "zoom_in")

@@ -53,3 +53,15 @@ def image(prompt: str, dest: Path, with_dash: bool = True):
         print(f"klein failed ({e}); falling back to FLUX.1 schnell without reference")
         r = _post(config.CF_TEXT_MODEL, json={"prompt": full[:2000], "steps": 8})
     _save(r, dest)
+
+
+def plate(still: Path, dest: Path):
+    """Same scene without Dash (FLUX.2 klein edit), used as the background layer for animation."""
+    form = {
+        "prompt": (None, "Remove the orange crash test dummy character completely from this image. "
+                         "Show only the empty background scene behind him, same composition, same camera, "
+                         "same lighting and colors. No character, no person, no text."),
+        "width": (None, str(config.IMG_W)), "height": (None, str(config.IMG_H)),
+        "input_image_0": (still.name, still.read_bytes(), "image/png"),
+    }
+    _save(_post(config.CF_EDIT_MODEL, files=form), dest)

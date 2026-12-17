@@ -1,0 +1,124 @@
+{
+  "id": "007-eleven-days-no-sleep",
+  "status": "published",
+  "title": "What if you never slept for 11 days? 😵",
+  "hook_text": "264 HOURS AWAKE",
+  "description": "What happens to your brain if you stay awake for 11 days? A 17-year-old really did it in 1964: 264 hours without sleep, watched by a sleep scientist. Dash the crash test dummy shows what happened, day by day.",
+  "tags": [
+    "what if",
+    "sleep deprivation",
+    "no sleep",
+    "11 days without sleep",
+    "264 hours awake",
+    "Randy Gardner",
+    "sleep record",
+    "brain",
+    "science shorts",
+    "dash",
+    "crash test dummy"
+  ],
+  "hashtags": [
+    "#whatif",
+    "#sleep",
+    "#brain",
+    "#shorts"
+  ],
+  "poll": "Next episode: should Earth stop spinning for one second (A) or should Dash grow one kilometer tall (B)? Comment A or B!",
+  "sources": [
+    {
+      "title": "NPR: Lessons from sleeplessness, the 60th anniversary of Randy Gardner's world record",
+      "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record"
+    },
+    {
+      "title": "Williamson & Feyer (2000): Moderate sleep deprivation produces impairments equivalent to legally prescribed levels of alcohol intoxication",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10984335/"
+    },
+    {
+      "title": "Wikipedia: Randy Gardner sleep deprivation experiment",
+      "url": "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment"
+    }
+  ],
+  "segments": [
+    {
+      "text": "What if Dash never slept for eleven days? By the end, he can't even count down from one hundred.",
+      "visual": "Dash standing next to his bed in a cozy bedroom at night, wide awake with tired eyes, a big round wall clock behind him, warm bedside lamp light on Dash",
+      "dash_action": "shake",
+      "camera": "push_in",
+      "fx": [
+        "dust",
+        "shake"
+      ]
+    },
+    {
+      "text": "This really happened. In 1964, a seventeen-year-old stayed awake for two hundred sixty-four hours, while a sleep scientist watched him.",
+      "visual": "Dash standing wide awake and energetic in a retro 1960s science lab with an old brain-wave monitor machine with glowing green screens, clipboard on a desk, no people",
+      "dash_action": "bounce",
+      "camera": "pan_right",
+      "overlay": "1964 · AGE 17",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "After only seventeen to nineteen hours awake, people in a study tested as badly as someone with alcohol in their blood.",
+      "visual": "Dash standing in a cozy living room next to a lamp, looking dizzy and wobbly with a goofy confused smile, small cartoon stars circling above his helmet",
+      "dash_action": "float",
+      "camera": "orbit",
+      "overlay": "LIKE 0.05% ALCOHOL",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "By day three: nausea, and his memory started slipping.",
+      "visual": "Dash standing in a messy room with blank sticky notes all over the wall behind him, holding his stomach with a queasy worried face",
+      "dash_action": "shake",
+      "camera": "pan_left",
+      "overlay": "DAY 3",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "By day eleven: mood swings, paranoia, even hallucinations.",
+      "visual": "Dash standing in a dark dreamlike room full of surreal floating melting clocks and glowing colorful shapes, looking paranoid and confused, warm light on Dash",
+      "dash_action": "float",
+      "camera": "push_in",
+      "overlay": "DAY 11",
+      "fx": [
+        "dust",
+        "shake"
+      ]
+    },
+    {
+      "text": "Asked to subtract seven from one hundred, again and again, he stopped at sixty-five and forgot what he was doing.",
+      "visual": "Dash standing in front of a big green chalkboard covered in messy chalk scribbles, scratching his helmet, very confused",
+      "dash_action": "shake",
+      "camera": "push_in",
+      "overlay": "100, 93, 86... 65?",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "Then he slept fourteen hours and forty-six minutes. Years later, Guinness stopped accepting sleep records because they are too dangerous.",
+      "visual": "Dash sleeping peacefully, sitting propped up against big pillows in a cozy bed, eyes closed, happy smile, blanket over his legs, warm lamp light",
+      "dash_action": "float",
+      "camera": "pull_out",
+      "overlay": "14 H 46 MIN",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "Guinness doesn't even track it anymore. So, could you last just one day?",
+      "visual": "Dash standing in a bedroom doorway holding a fluffy white pillow, giving a sleepy thumbs up, warm lamp light",
+      "dash_action": "bounce",
+      "camera": "orbit",
+      "fx": [
+        "dust"
+      ]
+    }
+  ],
+  "youtube_id": "SbbJUVL7HaI"
+}
