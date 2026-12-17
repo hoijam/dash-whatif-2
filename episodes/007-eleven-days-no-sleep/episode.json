@@ -40,15 +40,14 @@
   ],
   "segments": [
     {
-      "text": "What if you never slept for eleven days? By the end, you can't even count down from one hundred.",
+      "text": "What if Dash never slept for eleven days? By the end, he can't even count down from one hundred.",
       "visual": "Dash standing next to his bed in a cozy bedroom at night, wide awake with tired eyes, a big round wall clock behind him, warm bedside lamp light on Dash",
       "dash_action": "shake",
       "camera": "push_in",
       "fx": [
         "dust",
         "shake"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "This really happened. In 1964, a seventeen-year-old stayed awake for two hundred sixty-four hours, while a sleep scientist watched him.",
@@ -68,8 +67,7 @@
       "overlay": "LIKE 0.05% ALCOHOL",
       "fx": [
         "dust"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "By day three: nausea, and his memory started slipping.",
@@ -79,8 +77,7 @@
       "overlay": "DAY 3",
       "fx": [
         "dust"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "By day eleven: mood swings, paranoia, even hallucinations.",
@@ -91,8 +88,7 @@
       "fx": [
         "dust",
         "shake"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "Asked to subtract seven from one hundred, again and again, he stopped at sixty-five and forgot what he was doing.",
@@ -112,8 +108,7 @@
       "overlay": "14 H 46 MIN",
       "fx": [
         "dust"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "Guinness doesn't even track it anymore. So, could you last just one day?",
@@ -122,8 +117,7 @@
       "camera": "orbit",
       "fx": [
         "dust"
-      ],
-      "regen": true
+      ]
     }
   ]
 }

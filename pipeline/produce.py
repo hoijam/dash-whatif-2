@@ -55,6 +55,9 @@ def produce(ep_id: str, dry_run: bool = False) -> Path:
     episode, folder = load(ep_id)
     build = folder / "build"
     build.mkdir(parents=True, exist_ok=True)
+    al = build / "alignment.json"
+    if al.exists() and json.loads(al.read_text()).get("text") != tts.full_text(episode)[0]:
+        al.unlink()  # script text changed -> record the narration again
     if not (build / "alignment.json").exists():
         if dry_run and os.environ.get("DASH_TTS") != "kokoro":
             fake_tts(episode, build)
