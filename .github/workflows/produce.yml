@@ -30,7 +30,7 @@ permissions:
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     env:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
@@ -46,6 +46,11 @@ jobs:
         with:
           path: .models
           key: kokoro-v1.0
+      - name: Cache cut-out model (BiRefNet lite, for Dash animation)
+        uses: actions/cache@v4
+        with:
+          path: ~/.rembg
+          key: rembg-birefnet-lite-v1
       - name: Download voice model if missing
         run: |
           mkdir -p .models

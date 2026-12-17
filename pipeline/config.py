@@ -20,6 +20,8 @@ TTS_MODEL = os.environ.get("DASH_TTS_MODEL", "eleven_multilingual_v2")
 
 # Image provider: "cloudflare" (free daily quota, default) or "fal" (paid).
 IMAGE_PROVIDER = os.environ.get("DASH_IMAGES", "cloudflare")
+# "layers" = Dash cut out and animated over a clean background plate (free, CPU); "kenburns" = old zoom/pan on stills
+ANIMATION = os.environ.get("DASH_ANIMATION", "layers")
 VIDEO_CLIPS = os.environ.get("DASH_VIDEO", "none")  # "kling" (paid via fal) or "none" (code animation)
 CF_ACCOUNT_ID = os.environ.get("CF_ACCOUNT_ID", "").strip()
 CF_API_TOKEN = os.environ.get("CF_API_TOKEN", "").strip()

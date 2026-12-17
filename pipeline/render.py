@@ -137,7 +137,10 @@ def render(episode: dict, build: Path, out: Path):
     env = None
     for i, (seg, (s, e)) in enumerate(zip(episode["segments"], seg_times)):
         dash, plate = build / f"seg{i:02d}_dash.png", build / f"seg{i:02d}_plate.png"
-        if dash.exists() and plate.exists() and not (build / f"seg{i:02d}.mp4").exists():
+        use_layers = config.ANIMATION == "layers" and not (build / f"seg{i:02d}.mp4").exists()
+        if use_layers and not (dash.exists() and plate.exists()):
+            dash, plate = None, build / f"seg{i:02d}.png"  # no Dash in this shot: animate the scene itself
+        if use_layers and plate.exists():
             from . import animate
             if env is None:
                 env = animate.voice_envelope(narration, total)

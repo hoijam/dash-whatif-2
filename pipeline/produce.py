@@ -66,7 +66,8 @@ def produce(ep_id: str, dry_run: bool = False) -> Path:
     for i, seg in enumerate(episode["segments"]):
         png = build / f"seg{i:02d}.png"
         if seg.get("regen") and not dry_run:
-            png.unlink(missing_ok=True)
+            for x in ("", "_bg", "_dash", "_plate"):
+                (build / f"seg{i:02d}{x}.png").unlink(missing_ok=True)
         if not png.exists():
             if dry_run:
                 fake_image(i, seg["visual"], png)
@@ -77,6 +78,18 @@ def produce(ep_id: str, dry_run: bool = False) -> Path:
                     gen = visuals_free.image
                 gen(seg["visual"], png, with_dash=seg.get("dash", True))
             print(f"image {i+1}/{len(episode['segments'])} done")
+        if config.ANIMATION == "layers" and seg.get("dash", True) and not dry_run:
+            bg, dash, plate = (build / f"seg{i:02d}{x}.png" for x in ("_bg", "_dash", "_plate"))
+            if seg.get("regen") or not (dash.exists() and plate.exists()):
+                if config.IMAGE_PROVIDER == "cloudflare" and not bg.exists():
+                    try:
+                        from . import visuals_free
+                        visuals_free.plate(png, bg)
+                    except Exception as e:  # inpainting fallback inside layers.split
+                        print(f"plate {i+1} failed ({e}); using inpainting")
+                from . import layers
+                layers.split(png, bg if bg.exists() else None, dash, plate)
+                print(f"layers {i+1} done")
         if seg.get("motion") == "clip" and config.VIDEO_CLIPS == "kling" and not dry_run and not (build / f"seg{i:02d}.mp4").exists():
             visuals.clip(png, seg.get("clip_prompt", seg["visual"]), build / f"seg{i:02d}.mp4")
             print(f"clip {i+1} done")

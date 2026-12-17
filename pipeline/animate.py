@@ -146,8 +146,10 @@ def speed_lines(canvas, t, seed, strength=1.0):
 
 
 # ---------- main ----------
-def load_layers(dash_png: Path, plate_png: Path):
+def load_layers(dash_png: Path | None, plate_png: Path):
     plate = np.asarray(Image.open(plate_png).convert("RGB").resize((W, H), Image.LANCZOS)).astype(np.float32) / 255
+    if dash_png is None:  # scene without Dash: animate the background only
+        return plate, np.zeros((H, W, 4), np.float32), (0, 0, W - 1, H - 1)
     d = np.asarray(Image.open(dash_png).convert("RGBA").resize((W, H), Image.LANCZOS)).astype(np.float32) / 255
     ys, xs = np.nonzero(d[..., 3] > 0.05)
     box = (xs.min(), ys.min(), xs.max(), ys.max()) if len(xs) else (0, 0, W - 1, H - 1)
@@ -163,10 +165,10 @@ def swirl_maps(cx, cy, rad):
     return r, theta, w
 
 
-def segment(dash_png: Path, plate_png: Path, seg: dict, dur: float, dest: Path, *,
+def segment(dash_png: Path | None, plate_png: Path, seg: dict, dur: float, dest: Path, *,
             env: np.ndarray | None = None, env_offset: int = 0, seed: int = 0, punch_at: float | None = None):
     plate, sprite, (x0, y0, x1, y1) = load_layers(dash_png, plate_png)
-    action = seg.get("dash_action", "float")
+    action = seg.get("dash_action", "float") if dash_png is not None else "none"
     camera = seg.get("camera", "push_in")
     fx = set(seg.get("fx", ["dust"]))
     n = max(1, int(round(dur * FPS)))
