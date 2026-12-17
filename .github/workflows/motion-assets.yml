@@ -1,0 +1,42 @@
+name: Motion prototype assets
+on:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/motion-assets.yml", "tools/motion_assets.py"]
+  workflow_dispatch:
+    inputs:
+      episode:
+        default: 006-black-hole-feet-first
+permissions:
+  contents: write
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    env:
+      EP: ${{ inputs.episode || '006-black-hole-feet-first' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: Restore generated assets from the production cache
+        uses: actions/cache/restore@v4
+        with:
+          path: episodes/${{ env.EP }}/build
+          key: build-${{ env.EP }}-none
+          restore-keys: build-${{ env.EP }}-
+      - name: Background plates without Dash
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          ls -la episodes/$EP/build || true
+          python -m tools.motion_assets episodes/$EP/build
+      - name: Push assets to branch motion-assets
+        run: |
+          cd episodes/$EP/build
+          rm -f part*.mp4 video.mp4 concat.txt
+          git init -q -b motion-assets
+          git -c user.name=dash-bot -c user.email=actions@users.noreply.github.com add -A
+          git -c user.name=dash-bot -c user.email=actions@users.noreply.github.com commit -qm "assets $EP"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" motion-assets
