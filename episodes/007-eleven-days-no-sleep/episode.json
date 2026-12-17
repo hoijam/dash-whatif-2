@@ -41,13 +41,14 @@
   "segments": [
     {
       "text": "What if you never slept for eleven days? By the end, you can't even count down from one hundred.",
-      "visual": "Dash sitting upright on the edge of a bed at night in a dark cozy bedroom, eyes wide open with dark tired circles, a big round wall clock without numbers behind him, blue moonlight through the window",
+      "visual": "Dash standing next to his bed in a cozy bedroom at night, wide awake with tired eyes, a big round wall clock behind him, warm bedside lamp light on Dash",
       "dash_action": "shake",
       "camera": "push_in",
       "fx": [
         "dust",
         "shake"
-      ]
+      ],
+      "regen": true
     },
     {
       "text": "This really happened. In 1964, a seventeen-year-old stayed awake for two hundred sixty-four hours, while a sleep scientist watched him.",
@@ -61,34 +62,37 @@
     },
     {
       "text": "After only seventeen to nineteen hours awake, people in a study tested as badly as someone with alcohol in their blood.",
-      "visual": "Dash looking dizzy with swirly cartoon eyes and little stars circling around his head, standing in a cozy living room at night",
+      "visual": "Dash standing in a cozy living room next to a lamp, looking dizzy and wobbly with a goofy confused smile, small cartoon stars circling above his helmet",
       "dash_action": "float",
       "camera": "orbit",
       "overlay": "LIKE 0.05% ALCOHOL",
       "fx": [
         "dust"
-      ]
+      ],
+      "regen": true
     },
     {
       "text": "By day three: nausea, and his memory started slipping.",
-      "visual": "Dash looking queasy with a slightly green face, holding his stomach, standing in a messy room with blank sticky notes all over the wall behind him",
+      "visual": "Dash standing in a messy room with blank sticky notes all over the wall behind him, holding his stomach with a queasy worried face",
       "dash_action": "shake",
       "camera": "pan_left",
       "overlay": "DAY 3",
       "fx": [
         "dust"
-      ]
+      ],
+      "regen": true
     },
     {
       "text": "By day eleven: mood swings, paranoia, even hallucinations.",
-      "visual": "Dash looking paranoid and confused in a dark room full of surreal floating melting clocks and glowing colorful shapes like a strange dream",
+      "visual": "Dash standing in a dark dreamlike room full of surreal floating melting clocks and glowing colorful shapes, looking paranoid and confused, warm light on Dash",
       "dash_action": "float",
       "camera": "push_in",
       "overlay": "DAY 11",
       "fx": [
         "dust",
         "shake"
-      ]
+      ],
+      "regen": true
     },
     {
       "text": "Asked to subtract seven from one hundred, again and again, he stopped at sixty-five and forgot what he was doing.",
@@ -102,22 +106,24 @@
     },
     {
       "text": "Then he slept fourteen hours and forty-six minutes. Years later, Guinness stopped accepting sleep records because they are too dangerous.",
-      "visual": "Dash fast asleep lying in a cozy bed under a blanket with a peaceful smile, soft blue moonlight, calm bedroom",
+      "visual": "Dash sleeping peacefully, sitting propped up against big pillows in a cozy bed, eyes closed, happy smile, blanket over his legs, warm lamp light",
       "dash_action": "float",
       "camera": "pull_out",
       "overlay": "14 H 46 MIN",
       "fx": [
         "dust"
-      ]
+      ],
+      "regen": true
     },
     {
       "text": "Guinness doesn't even track it anymore. So, could you last just one day?",
-      "visual": "Dash standing in a bedroom doorway in pajamas-like pose holding a fluffy pillow, giving a sleepy thumbs up, warm lamp light",
+      "visual": "Dash standing in a bedroom doorway holding a fluffy white pillow, giving a sleepy thumbs up, warm lamp light",
       "dash_action": "bounce",
       "camera": "orbit",
       "fx": [
         "dust"
-      ]
+      ],
+      "regen": true
     }
   ]
 }

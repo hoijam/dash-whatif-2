@@ -51,6 +51,11 @@ jobs:
         with:
           path: ~/.rembg
           key: rembg-birefnet-lite-v1
+      - name: Cache depth model (Depth Anything V2 small)
+        uses: actions/cache@v4
+        with:
+          path: .models/depth_anything_v2_vits_dynamic.onnx
+          key: depth-anything-v2-small-dynamic
       - name: Download voice model if missing
         run: |
           mkdir -p .models

@@ -145,12 +145,47 @@ def speed_lines(canvas, t, seed, strength=1.0):
                  (int(cx + r2 * math.cos(a)), int(cy + r2 * math.sin(a))), (k, k, k), int(rng.integers(2, 6)), cv2.LINE_AA)
 
 
+# ---------- Dash colour lock ----------
+_ref_stats = None
+
+
+def _skin_mask(rgb8):
+    hsv = cv2.cvtColor(rgb8, cv2.COLOR_RGB2HSV)
+    h, sat, val = hsv[..., 0].astype(np.float32), hsv[..., 1].astype(np.float32), hsv[..., 2].astype(np.float32)
+    m = np.clip(1 - np.abs(h - 13) / 10, 0, 1) * np.clip((sat - 60) / 60, 0, 1) * np.clip((val - 25) / 40, 0, 1)
+    return cv2.GaussianBlur(m, (0, 0), 2)
+
+
+def lock_dash_colour(sprite):
+    """Pull Dash's orange plastic back to the reference colour (dark scenes made him look brown)."""
+    global _ref_stats
+    if _ref_stats is None:
+        ref = np.asarray(Image.open(config.CHARACTER_REF).convert("RGB"))
+        lab = cv2.cvtColor(ref, cv2.COLOR_RGB2LAB).astype(np.float32)
+        m = _skin_mask(ref) > 0.5
+        _ref_stats = lab[m].mean(axis=0)
+    rgb8 = (np.clip(sprite[..., :3], 0, 1) * 255).astype(np.uint8)
+    m = _skin_mask(rgb8) * (sprite[..., 3] > 0.5)
+    if m.sum() < 500:
+        return sprite
+    lab = cv2.cvtColor(rgb8, cv2.COLOR_RGB2LAB).astype(np.float32)
+    cur = (lab * m[..., None]).sum(axis=(0, 1)) / m.sum()
+    shift = (_ref_stats - cur) * np.array([0.75, 0.9, 0.9])
+    lab = lab + shift * m[..., None]
+    # lift the whole figure a little in dark scenes so he reads at feed size
+    lift = max(0.0, (_ref_stats[0] - cur[0]) * 0.25)
+    lab[..., 0] = lab[..., 0] + lift * (sprite[..., 3] > 0.05)
+    out = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB).astype(np.float32) / 255
+    return np.dstack([out, sprite[..., 3]])
+
+
 # ---------- main ----------
 def load_layers(dash_png: Path | None, plate_png: Path):
     plate = np.asarray(Image.open(plate_png).convert("RGB").resize((W, H), Image.LANCZOS)).astype(np.float32) / 255
     if dash_png is None:  # scene without Dash: animate the background only
         return plate, np.zeros((H, W, 4), np.float32), (0, 0, W - 1, H - 1)
     d = np.asarray(Image.open(dash_png).convert("RGBA").resize((W, H), Image.LANCZOS)).astype(np.float32) / 255
+    d = lock_dash_colour(d)
     ys, xs = np.nonzero(d[..., 3] > 0.05)
     box = (xs.min(), ys.min(), xs.max(), ys.max()) if len(xs) else (0, 0, W - 1, H - 1)
     return plate, d, box
@@ -187,6 +222,14 @@ def segment(dash_png: Path | None, plate_png: Path, seg: dict, dur: float, dest:
     if "swirl" in fx:
         sr, stheta, sw = swirl_maps(cx, cy, rad)
     rgb_sprite = sprite[..., :3] * sprite[..., 3:4]  # premultiplied
+    dmap = None
+    if "swirl" not in fx and seg.get("parallax", True):
+        try:
+            from . import depth
+            dmap = depth.cached(plate_png, plate).astype(np.float32)
+            gy, gx = np.mgrid[0:H, 0:W].astype(np.float32)
+        except Exception as ex:  # no depth model: flat background
+            print("depth failed:", ex)
 
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                              "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
@@ -199,7 +242,7 @@ def segment(dash_png: Path | None, plate_png: Path, seg: dict, dur: float, dest:
         # --- camera ---
         z, ox, oy, roll = 1.10, 0.0, 0.0, 0.0
         if camera == "push_in":
-            z = 1.08 + 0.16 * smooth(p)
+            z = 1.08 + 0.10 * smooth(p)
         elif camera == "pull_out":
             z = 1.26 - 0.16 * smooth(p)
         elif camera == "pan_left":
@@ -210,10 +253,23 @@ def segment(dash_png: Path | None, plate_png: Path, seg: dict, dur: float, dest:
             ox = 50 * math.sin(p * 3.1); roll = 2.5 * math.sin(p * 3.1); z = 1.16
         if punch_at is not None and t >= punch_at:
             z += 0.06 * math.exp(-(t - punch_at) * 7)  # punch-in when the number badge pops
-        sh = 6 if "shake" in fx else 1.5
-        ox += sh * noise1(t, seed); oy += sh * noise1(t, seed + 9)
-        roll += (0.6 if "shake" in fx else 0.15) * noise1(t * 0.7, seed + 4)
+        sh = 10 if "shake" in fx else 4
+        ox += sh * noise1(t * 0.18, seed); oy += sh * noise1(t * 0.18, seed + 9)
+        roll += (0.8 if "shake" in fx else 0.3) * noise1(t * 0.12, seed + 4)
         cam = affine(W / 2, H / 2, z, z, roll, ox, oy)
+        # depth parallax motion (pixels at depth 1)
+        px = py = 0.0
+        dz = 0.10 * smooth(p)
+        if camera == "pan_left":
+            px = -90 + 180 * smooth(p)
+        elif camera == "pan_right":
+            px = 90 - 180 * smooth(p)
+        elif camera == "orbit":
+            px = 80 * math.sin(p * 3.1 - 1.5); py = 25 * math.cos(p * 3.1)
+        elif camera == "pull_out":
+            dz = 0.12 * (1 - smooth(p))
+        elif camera == "push_in":
+            dz = 0.12 * smooth(p); px = 30 * math.sin(p * 2)
 
         # --- background ---
         if "swirl" in fx:
@@ -224,6 +280,16 @@ def segment(dash_png: Path | None, plate_png: Path, seg: dict, dur: float, dest:
             base = cv2.remap(plate, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
             frame = cv2.warpAffine(base, cam, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
             del inv
+        elif dmap is not None:
+            # 2.5D parallax: near things (depth 1) move and grow more than far things (depth 0)
+            inv = cv2.invertAffineTransform(cam)
+            u = (inv[0, 0] * gx + inv[0, 1] * gy + inv[0, 2]).astype(np.float32)
+            v = (inv[1, 0] * gx + inv[1, 1] * gy + inv[1, 2]).astype(np.float32)
+            dd = cv2.remap(dmap, u, v, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+            k = 1 + dz * dd
+            mx = (W / 2 + (u - W / 2) / k - px * dd).astype(np.float32)
+            my = (H / 2 + (v - H / 2) / k - py * dd).astype(np.float32)
+            frame = cv2.remap(plate, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         else:
             frame = cv2.warpAffine(plate, cam, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
@@ -242,7 +308,7 @@ def segment(dash_png: Path | None, plate_png: Path, seg: dict, dur: float, dest:
             sx = sy = 0.55 + 0.45 * pop
             rot, tx, ty = 0.0, 0.0, 0.0
             pv = pivot
-            talk = 0.035 * e  # squash with the voice
+            talk = 0.0  # (voice squash removed: read as trembling)
             if action == "float":
                 ty = 18 * math.sin(t * 2.2 + seed)
                 tx = 10 * math.sin(t * 1.3 + seed)
@@ -275,8 +341,8 @@ def segment(dash_png: Path | None, plate_png: Path, seg: dict, dur: float, dest:
             elif action == "fall":
                 ty = -200 + 500 * p
                 rot = 20 * math.sin(t * 6)
-            elif action == "shake":
-                tx = 9 * math.sin(t * 40); rot = 2.5 * math.sin(t * 33)
+            elif action == "shake":  # nervous sway, slow enough not to look like a glitch
+                tx = 14 * math.sin(t * 3.2); rot = 3.5 * math.sin(t * 2.6 + 1); ty = 6 * math.sin(t * 5.0)
             sy *= 1 + talk
             sx *= 1 - talk * 0.5
             fit = 0.78 * H / max(dash_h * sy, 1)  # never let Dash grow out of the frame
@@ -285,6 +351,10 @@ def segment(dash_png: Path | None, plate_png: Path, seg: dict, dur: float, dest:
             dm = affine(pv[0], pv[1], sx, sy, rot, tx, ty)
             # Dash sits closer to the camera than the background: a bit more parallax
             par = cam.copy(); par[:, 2] += np.array([ox, oy]) * 0.6
+            if dmap is not None:  # Dash stands in the front: same parallax as near depth
+                dd_dash = 0.9
+                zd = 1 + dz * 0.5
+                par = compose(par, affine(W / 2, H / 2, zd, zd, 0, px * dd_dash, py * dd_dash))
             full = compose(par, dm)
             layer = cv2.warpAffine(np.dstack([rgb_sprite, sprite[..., 3]]), full, (W, H), flags=cv2.INTER_LINEAR,
                                    borderMode=cv2.BORDER_CONSTANT, borderValue=0)

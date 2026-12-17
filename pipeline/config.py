@@ -45,7 +45,10 @@ STYLE = (
 )
 DASH_DESCRIPTION = (
     "Dash, a friendly orange crash test dummy with a round head, black-and-yellow crash test "
-    "target markings on the temples, a scratched white helmet and expressive cartoon eyes"
+    "target markings on the temples, a scratched white helmet and expressive cartoon eyes, "
+    "bright orange glossy plastic skin (never brown, never green), navy blue sleeveless bodysuit with round orange "
+    "knee joints, always wearing his white helmet and never any other clothes, normal cartoon eyes, "
+    "brightly lit by a warm key light so he stands out clearly from the background"
 )
 
 # YouTube
