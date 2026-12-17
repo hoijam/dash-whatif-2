@@ -56,4 +56,4 @@ YT_CLIENT_ID = os.environ.get("YT_CLIENT_ID", "").strip()
 YT_CLIENT_SECRET = os.environ.get("YT_CLIENT_SECRET", "").strip()
 YT_REFRESH_TOKEN = os.environ.get("YT_REFRESH_TOKEN", "").strip()
 YT_CATEGORY = "28"  # Science & Technology
-AI_NOTE = "Made with AI assistance: visuals and narration are AI-generated, facts are researched and sourced below."
+AI_NOTE = "Made with AI assistance: visuals and narration are AI-generated, facts are researched and sourced above."

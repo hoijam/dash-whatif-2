@@ -1,6 +1,6 @@
 {
   "id": "007-eleven-days-no-sleep",
-  "status": "draft",
+  "status": "published",
   "title": "What if you never slept for 11 days? 😵",
   "hook_text": "264 HOURS AWAKE",
   "description": "What happens to your brain if you stay awake for 11 days? A 17-year-old really did it in 1964: 264 hours without sleep, watched by a sleep scientist. Dash the crash test dummy shows what happened, day by day.",
@@ -119,5 +119,6 @@
         "dust"
       ]
     }
-  ]
+  ],
+  "youtube_id": "SbbJUVL7HaI"
 }
