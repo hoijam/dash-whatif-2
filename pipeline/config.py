@@ -1,4 +1,4 @@
-"""Shared settings for the Dash 'What If?' pipeline. Secrets come from environment variables."""
+"""Shared settings for the Dash vs. Physics pipeline. Secrets come from environment variables."""
 import os
 from pathlib import Path
 
@@ -54,6 +54,8 @@ DASH_DESCRIPTION = (
 )
 
 # YouTube
+CHANNEL_NAME = os.environ.get("DASH_CHANNEL_NAME", "Dash vs. Physics")
+CHANNEL_TAG = os.environ.get("DASH_CHANNEL_TAG", "#DashVsPhysics")
 YT_CLIENT_ID = os.environ.get("YT_CLIENT_ID", "").strip()
 YT_CLIENT_SECRET = os.environ.get("YT_CLIENT_SECRET", "").strip()
 YT_REFRESH_TOKEN = os.environ.get("YT_REFRESH_TOKEN", "").strip()
