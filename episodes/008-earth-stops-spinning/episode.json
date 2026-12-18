@@ -119,8 +119,7 @@
       "camera": "pull_out",
       "fx": [
         "dust"
-      ],
-      "regen": true
+      ]
     }
   ]
 }
