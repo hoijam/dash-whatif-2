@@ -11,7 +11,7 @@ Status: [ ] open · [s] scripted · [p] published
 - [ ] Dash stands on the Sun for one second (5/5/5)
 - [p] 006 Dash falls into a black hole: which part goes first? (5/5/5) – public 2026-12-08 QlevrNcuZPQ
 - [ ] The Moon disappears tonight (5/4/5)
-- [ ] Earth stops spinning for one second (5/5/5)
+- [s] 008 Earth stops spinning in one second (5/5/5) – poll option A of 007
 - [ ] Dash jumps on Saturn's rings (4/5/5)
 - [ ] A day on Venus lasts longer than its year (4/4/5)
 - [ ] Dash throws a baseball at the speed of light (5/5/5)
@@ -28,7 +28,7 @@ Status: [ ] open · [s] scripted · [p] published
 - [ ] Dash survives a volcano's lava lake? (4/5/4 – no gore)
 
 ## Human body (thought experiments only, never advice)
-- [ ] Dash doesn't sleep for 11 days (5/3/4)
+- [p] 007 Dash doesn't sleep for 11 days – public 2026-12-17 SbbJUVL7HaI
 - [ ] Dash holds his breath at the deepest freediving depth (4/4/4)
 - [ ] What 9 G of acceleration does to a fighter pilot (Dash) (5/5/4)
 - [ ] Dash's body at absolute zero (4/4/4)

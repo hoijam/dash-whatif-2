@@ -1,0 +1,106 @@
+{
+  "id": "008-earth-stops-spinning",
+  "status": "scripted",
+  "title": "Earth stops in 1 second. Who survives? 🌍",
+  "hook_text": "45 G STOP",
+  "description": "What if Earth stopped spinning in 1 second? The ground at the equator moves at about 1,600 km/h, so everything not attached to bedrock would keep going. Dash the crash test dummy buckles in to find out what that stop would feel like.",
+  "tags": [
+    "what if",
+    "what if earth stopped spinning",
+    "earth stops spinning",
+    "earth rotation speed",
+    "g force",
+    "John Stapp",
+    "rocket sled",
+    "seat belt",
+    "physics",
+    "science shorts",
+    "dash",
+    "crash test dummy"
+  ],
+  "hashtags": [
+    "#whatif",
+    "#earth",
+    "#physics",
+    "#shorts"
+  ],
+  "poll": "Where would you rather be when Earth stops: the equator (A) or the North Pole (B)? Comment A or B!",
+  "math_note": "1,600 km/h = 444 m/s. Stopping in 1 s = 444 m/s² ≈ 45 × Earth's gravity (9.81 m/s²).",
+  "sources": [
+    {
+      "title": "Space.com: What would happen if Earth stopped spinning?",
+      "url": "https://www.space.com/what-would-happen-if-earth-stopped-spinning"
+    },
+    {
+      "title": "Smithsonian National Air and Space Museum, How Things Fly: If Earth stopped rotating, what would happen?",
+      "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen"
+    },
+    {
+      "title": "U.S. Air Force: 60 years later, earning the title 'the fastest man on earth' (John Stapp, 1954)",
+      "url": "https://www.af.mil/News/Article-Display/Article/555822/60-years-later-earning-the-title-the-fastest-man-on-earth/"
+    }
+  ],
+  "segments": [
+    {
+      "text": "You think you're standing still, but you and Dash move at up to sixteen hundred kilometers an hour. What if Earth stopped in one second?",
+      "visual": "Dash standing relaxed on a sunny tropical beach at the equator with palm trees and calm turquoise sea, big blue sky, bright daylight on Dash",
+      "dash_action": "float",
+      "camera": "push_in",
+      "fx": ["dust"]
+    },
+    {
+      "text": "You don't feel it, because the air and oceans spin with you.",
+      "visual": "Dash standing on a grassy hill under a huge blue sky with soft white clouds, the ocean in the distance, looking calm and happy",
+      "dash_action": "bounce",
+      "camera": "pan_right",
+      "overlay": "1,600 KM/H",
+      "fx": ["dust"]
+    },
+    {
+      "text": "But if Earth hits the brakes, the ground stops. The air doesn't. It sweeps away anything not attached to bedrock.",
+      "visual": "Dash bracing against an extreme sideways wind on an open plain, palm trees bent flat, sand and leaves flying horizontally, dramatic stormy sky, no people",
+      "dash_action": "shake",
+      "camera": "pan_left",
+      "overlay": "GROUND STOPS",
+      "fx": ["speed_lines", "dust", "shake"]
+    },
+    {
+      "text": "So Dash's team bolts his seat down and buckles him in.",
+      "visual": "Dash sitting in a sturdy crash test seat bolted to a concrete slab outdoors, wearing a thick racing harness seat belt, giving a thumbs up, bright daylight",
+      "dash_action": "bounce",
+      "camera": "push_in",
+      "fx": ["dust"]
+    },
+    {
+      "text": "Sixteen hundred to zero in one second? About forty-five g, forty-five times his weight.",
+      "visual": "Dash strapped in a crash test seat with his body pressed hard into the harness, face strained, motion blur streaks in the background, dramatic light on Dash",
+      "dash_action": "shake",
+      "camera": "push_in",
+      "overlay": "45 G",
+      "fx": ["speed_lines", "shake"]
+    },
+    {
+      "text": "Now the twist. In 1954, a doctor rode a rocket sled from a thousand kilometers an hour to zero in one point four seconds.",
+      "visual": "Dash sitting on a vintage 1950s silver rocket sled on long straight rails across a flat desert, flames from the rockets, clear sky, no people",
+      "dash_action": "float",
+      "camera": "pan_right",
+      "overlay": "1954 · 1.4 S",
+      "fx": ["speed_lines", "dust"]
+    },
+    {
+      "text": "Over forty g. He survived, and then fought for seat belts in every car.",
+      "visual": "Dash sitting in the driver seat of a plain generic car with no logos, clicking his seat belt closed, smiling, warm daylight",
+      "dash_action": "bounce",
+      "camera": "orbit",
+      "overlay": "40+ G",
+      "fx": ["dust"]
+    },
+    {
+      "text": "So, would you rather be on the equator, or on the North Pole, where the ground barely moves?",
+      "visual": "Dash standing on white Arctic sea ice at the North Pole under a pale blue sky, waving, a small flag pole with no flag nearby, soft daylight on Dash",
+      "dash_action": "float",
+      "camera": "pull_out",
+      "fx": ["dust"]
+    }
+  ]
+}
