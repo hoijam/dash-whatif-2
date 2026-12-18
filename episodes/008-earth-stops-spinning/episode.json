@@ -3,7 +3,7 @@
   "status": "scripted",
   "title": "Earth stops in 1 second. Who survives? 🌍",
   "hook_text": "45 G STOP",
-  "description": "What if Earth stopped spinning in 1 second? The ground at the equator moves at about 1,600 km/h, so everything not attached to bedrock would keep going. Dash the crash test dummy buckles in to find out what that stop would feel like.",
+  "description": "What if Earth stopped spinning in 1 second? The ground at the equator moves at about 1,600 km/h, so everything not attached to bedrock would keep going. Dash the crash test dummy buckles in to find out what that stop would feel like.\n\nThe math: 1,600 km/h = 444 m/s. Stopping in 1 s = 444 m/s² ≈ 45 × Earth's gravity (9.81 m/s²).",
   "tags": [
     "what if",
     "what if earth stopped spinning",
@@ -25,7 +25,6 @@
     "#shorts"
   ],
   "poll": "Where would you rather be when Earth stops: the equator (A) or the North Pole (B)? Comment A or B!",
-  "math_note": "1,600 km/h = 444 m/s. Stopping in 1 s = 444 m/s² ≈ 45 × Earth's gravity (9.81 m/s²).",
   "sources": [
     {
       "title": "Space.com: What would happen if Earth stopped spinning?",
@@ -46,7 +45,9 @@
       "visual": "Dash standing relaxed on a sunny tropical beach at the equator with palm trees and calm turquoise sea, big blue sky, bright daylight on Dash",
       "dash_action": "float",
       "camera": "push_in",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "You don't feel it, because the air and oceans spin with you.",
@@ -54,22 +55,31 @@
       "dash_action": "bounce",
       "camera": "pan_right",
       "overlay": "1,600 KM/H",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "But if Earth hits the brakes, the ground stops. The air doesn't. It sweeps away anything not attached to bedrock.",
-      "visual": "Dash bracing against an extreme sideways wind on an open plain, palm trees bent flat, sand and leaves flying horizontally, dramatic stormy sky, no people",
+      "visual": "Dash leaning forward hard against a violent sideways wind on an open sandy plain, surprised worried face, palm trees bent almost flat, sand and leaves streaking horizontally, dark stormy sky, no people",
       "dash_action": "shake",
       "camera": "pan_left",
       "overlay": "GROUND STOPS",
-      "fx": ["speed_lines", "dust", "shake"]
+      "fx": [
+        "speed_lines",
+        "dust",
+        "shake"
+      ],
+      "regen": true
     },
     {
       "text": "So Dash's team bolts his seat down and buckles him in.",
       "visual": "Dash sitting in a sturdy crash test seat bolted to a concrete slab outdoors, wearing a thick racing harness seat belt, giving a thumbs up, bright daylight",
       "dash_action": "bounce",
       "camera": "push_in",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "Sixteen hundred to zero in one second? About forty-five g, forty-five times his weight.",
@@ -77,7 +87,10 @@
       "dash_action": "shake",
       "camera": "push_in",
       "overlay": "45 G",
-      "fx": ["speed_lines", "shake"]
+      "fx": [
+        "speed_lines",
+        "shake"
+      ]
     },
     {
       "text": "Now the twist. In 1954, a doctor rode a rocket sled from a thousand kilometers an hour to zero in one point four seconds.",
@@ -85,7 +98,10 @@
       "dash_action": "float",
       "camera": "pan_right",
       "overlay": "1954 · 1.4 S",
-      "fx": ["speed_lines", "dust"]
+      "fx": [
+        "speed_lines",
+        "dust"
+      ]
     },
     {
       "text": "Over forty g. He survived, and then fought for seat belts in every car.",
@@ -93,14 +109,19 @@
       "dash_action": "bounce",
       "camera": "orbit",
       "overlay": "40+ G",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "So, would you rather be on the equator, or on the North Pole, where the ground barely moves?",
-      "visual": "Dash standing on white Arctic sea ice at the North Pole under a pale blue sky, waving, a small flag pole with no flag nearby, soft daylight on Dash",
-      "dash_action": "float",
+      "visual": "Dash standing on flat empty white Arctic sea ice at the North Pole, arms relaxed at his sides, friendly smile, empty horizon, pale blue sky, soft daylight on Dash",
+      "dash_action": "bounce",
       "camera": "pull_out",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ],
+      "regen": true
     }
   ]
 }
