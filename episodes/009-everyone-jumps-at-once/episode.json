@@ -1,6 +1,6 @@
 {
   "id": "009-everyone-jumps-at-once",
-  "status": "scripted",
+  "status": "published",
   "title": "Can 8 billion people move the Earth? 🌍",
   "hook_text": "EVERYONE JUMPS",
   "description": "What if everyone on Earth jumped at the same time? 8 billion people push the planet down when they jump. Dash the crash test dummy does the math: Earth moves, but by less than the width of a single atom.\n\nThe math: 8 billion × 62 kg (average adult) ≈ 500 billion kg. Earth = 5.97 × 10^24 kg, about 12 trillion times more. A 0.5 m jump moves Earth 0.5 m × (500 billion ÷ 5.97 × 10^24) ≈ 0.00000000000004 m. An atom is about 0.0000000001 m wide, so that is roughly 2,000 times smaller.",
@@ -124,5 +124,6 @@
         "dust"
       ]
     }
-  ]
+  ],
+  "youtube_id": "Qx6oMKCK6gY"
 }
