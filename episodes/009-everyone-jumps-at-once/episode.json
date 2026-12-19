@@ -70,8 +70,7 @@
       "overlay": "500,000,000,000 KG",
       "fx": [
         "dust"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "Sounds huge. But Earth is about twelve trillion times heavier than all of us.",
@@ -81,8 +80,7 @@
       "overlay": "×12 TRILLION",
       "fx": [
         "stars"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "Every jump pushes the planet the other way. So Earth does move.",
