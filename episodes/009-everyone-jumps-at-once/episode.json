@@ -48,7 +48,9 @@
       "visual": "Dash crouching, ready to jump, on a wide green city park lawn on a sunny day, tall city skyline in the background, bright daylight on Dash",
       "dash_action": "bounce",
       "camera": "push_in",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "Here's the plan. On Dash's signal, everyone jumps half a meter, at the exact same second.",
@@ -56,23 +58,31 @@
       "dash_action": "shake",
       "camera": "pan_right",
       "overlay": "3 · 2 · 1 · JUMP",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "Together we weigh about half a trillion kilograms.",
-      "visual": "Dash standing proudly on top of a gigantic old-fashioned weighing scale with a huge dial, in a bright warehouse, warm light on Dash",
+      "visual": "One single Dash, full body, standing in the lower half of the frame on a wide low industrial floor scale with a big round dial on a post beside him, smiling face clearly visible, bright warehouse, warm light on Dash",
       "dash_action": "bounce",
       "camera": "pull_out",
       "overlay": "500,000,000,000 KG",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ],
+      "regen": true
     },
     {
       "text": "Sounds huge. But Earth is about twelve trillion times heavier than all of us.",
-      "visual": "Dash floating in space next to a huge glowing planet Earth, looking tiny and surprised, stars all around, sunlight on Dash",
+      "visual": "One single Dash alone, floating in space in front of a huge glowing planet Earth, looking tiny and amazed, stars all around, sunlight on Dash",
       "dash_action": "float",
       "camera": "orbit",
       "overlay": "×12 TRILLION",
-      "fx": ["stars"]
+      "fx": [
+        "stars"
+      ],
+      "regen": true
     },
     {
       "text": "Every jump pushes the planet the other way. So Earth does move.",
@@ -80,7 +90,11 @@
       "dash_action": "bounce",
       "camera": "push_in",
       "overlay": "EARTH MOVES",
-      "fx": ["speed_lines", "dust", "shake"]
+      "fx": [
+        "speed_lines",
+        "dust",
+        "shake"
+      ]
     },
     {
       "text": "Now the twist. It moves less than a ten-trillionth of a meter. That's thousands of times smaller than a single atom.",
@@ -88,7 +102,9 @@
       "dash_action": "float",
       "camera": "push_in",
       "overlay": "< 1 ATOM",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "And when everyone lands, Earth moves right back. Net result: zero.",
@@ -96,14 +112,19 @@
       "dash_action": "bounce",
       "camera": "pull_out",
       "overlay": "NET: 0",
-      "fx": ["dust", "shake"]
+      "fx": [
+        "dust",
+        "shake"
+      ]
     },
     {
       "text": "So jump as hard as you want. Earth won't notice. Would you still join Dash's big jump?",
       "visual": "Dash standing on a hilltop at sunset with arms raised high in celebration, golden light on Dash, wide sky",
       "dash_action": "bounce",
       "camera": "orbit",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     }
   ]
 }
