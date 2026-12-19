@@ -1,0 +1,109 @@
+{
+  "id": "009-everyone-jumps-at-once",
+  "status": "scripted",
+  "title": "Can 8 billion people move the Earth? 🌍",
+  "hook_text": "EVERYONE JUMPS",
+  "description": "What if everyone on Earth jumped at the same time? 8 billion people push the planet down when they jump. Dash the crash test dummy does the math: Earth moves, but by less than the width of a single atom.\n\nThe math: 8 billion × 62 kg (average adult) ≈ 500 billion kg. Earth = 5.97 × 10^24 kg, about 12 trillion times more. A 0.5 m jump moves Earth 0.5 m × (500 billion ÷ 5.97 × 10^24) ≈ 0.00000000000004 m. An atom is about 0.0000000001 m wide, so that is roughly 2,000 times smaller.",
+  "tags": [
+    "what if",
+    "what if everyone jumped at the same time",
+    "everyone on earth jumps",
+    "8 billion people jump",
+    "can humans move the earth",
+    "newton's third law",
+    "physics",
+    "science shorts",
+    "dash",
+    "crash test dummy",
+    "Dash vs Physics"
+  ],
+  "hashtags": [
+    "#DashVsPhysics",
+    "#whatif",
+    "#physics",
+    "#shorts"
+  ],
+  "poll": "Would you join the world's biggest jump? Comment YES or NO!",
+  "sources": [
+    {
+      "title": "United Nations: Day of Eight Billion, 15 November 2022",
+      "url": "https://www.un.org/development/desa/pd/node/4259"
+    },
+    {
+      "title": "Walpole et al. (2012), The weight of nations: an estimation of adult human biomass, BMC Public Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3408371"
+    },
+    {
+      "title": "NASA Earth Fact Sheet (mass 5.97 × 10^24 kg)",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    {
+      "title": "The Physics Factbook: Diameter of an atom",
+      "url": "https://hypertextbook.com/facts/1996/MichaelPhillip.shtml"
+    }
+  ],
+  "segments": [
+    {
+      "text": "What if you and Dash jumped with all eight billion people? Earth moves, but you would never feel it.",
+      "visual": "Dash crouching, ready to jump, on a wide green city park lawn on a sunny day, tall city skyline in the background, bright daylight on Dash",
+      "dash_action": "bounce",
+      "camera": "push_in",
+      "fx": ["dust"]
+    },
+    {
+      "text": "Here's the plan. On Dash's signal, everyone jumps half a meter, at the exact same second.",
+      "visual": "Dash standing on a small wooden stage in a park holding a big red megaphone up to his mouth, a giant countdown clock behind him, sunny day",
+      "dash_action": "shake",
+      "camera": "pan_right",
+      "overlay": "3 · 2 · 1 · JUMP",
+      "fx": ["dust"]
+    },
+    {
+      "text": "Together we weigh about half a trillion kilograms.",
+      "visual": "Dash standing proudly on top of a gigantic old-fashioned weighing scale with a huge dial, in a bright warehouse, warm light on Dash",
+      "dash_action": "bounce",
+      "camera": "pull_out",
+      "overlay": "500,000,000,000 KG",
+      "fx": ["dust"]
+    },
+    {
+      "text": "Sounds huge. But Earth is about twelve trillion times heavier than all of us.",
+      "visual": "Dash floating in space next to a huge glowing planet Earth, looking tiny and surprised, stars all around, sunlight on Dash",
+      "dash_action": "float",
+      "camera": "orbit",
+      "overlay": "×12 TRILLION",
+      "fx": ["stars"]
+    },
+    {
+      "text": "Every jump pushes the planet the other way. So Earth does move.",
+      "visual": "Dash jumping high in the air above a green park lawn, arms up, happy face, blue sky with clouds, dynamic motion",
+      "dash_action": "bounce",
+      "camera": "push_in",
+      "overlay": "EARTH MOVES",
+      "fx": ["speed_lines", "dust", "shake"]
+    },
+    {
+      "text": "Now the twist. It moves less than a ten-trillionth of a meter. That's thousands of times smaller than a single atom.",
+      "visual": "Dash holding a giant magnifying glass and squinting at a tiny glowing atom model floating in the air, in a cozy science lab, warm light on Dash",
+      "dash_action": "float",
+      "camera": "push_in",
+      "overlay": "< 1 ATOM",
+      "fx": ["dust"]
+    },
+    {
+      "text": "And when everyone lands, Earth moves right back. Net result: zero.",
+      "visual": "Dash landing on the grass in a park with a big puff of dust, knees bent, giving a thumbs up, sunny day",
+      "dash_action": "bounce",
+      "camera": "pull_out",
+      "overlay": "NET: 0",
+      "fx": ["dust", "shake"]
+    },
+    {
+      "text": "So jump as hard as you want. Earth won't notice. Would you still join Dash's big jump?",
+      "visual": "Dash standing on a hilltop at sunset with arms raised high in celebration, golden light on Dash, wide sky",
+      "dash_action": "bounce",
+      "camera": "orbit",
+      "fx": ["dust"]
+    }
+  ]
+}
