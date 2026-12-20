@@ -36,15 +36,20 @@
       "visual": "One single Dash standing inside a glass dome base on Venus, glowing orange hazy sky and rocky volcanic landscape outside the glass, warm light on Dash, looking excited",
       "dash_action": "bounce",
       "camera": "push_in",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "Venus spins so slowly that one turn takes two hundred forty-three Earth days.",
-      "visual": "One single Dash floating in space next to a huge yellowish cloudy planet Venus, pointing at it, stars all around, sunlight on Dash",
+      "visual": "One single Dash, full body, standing upright on a small flat asteroid rock in space, arms relaxed at his sides, smiling, a huge yellowish cloudy planet Venus in the background, stars all around, sunlight on Dash",
       "dash_action": "float",
       "camera": "orbit",
       "overlay": "1 DAY = 243 DAYS",
-      "fx": ["stars"]
+      "fx": [
+        "stars"
+      ],
+      "regen": true
     },
     {
       "text": "But one trip around the Sun takes only two hundred twenty-five.",
@@ -52,7 +57,9 @@
       "dash_action": "float",
       "camera": "pan_right",
       "overlay": "1 YEAR = 225 DAYS",
-      "fx": ["stars"]
+      "fx": [
+        "stars"
+      ]
     },
     {
       "text": "So Dash's day is longer than his year. Happy birthday, Dash!",
@@ -60,7 +67,9 @@
       "dash_action": "bounce",
       "camera": "push_in",
       "overlay": "DAY > YEAR",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "Now the twist. Venus spins backward, so the Sun rises in the west and sets in the east.",
@@ -68,7 +77,9 @@
       "dash_action": "shake",
       "camera": "pan_left",
       "overlay": "SUNRISE: WEST",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "Just don't step outside. The ground is about four hundred sixty-seven degrees Celsius,",
@@ -76,7 +87,10 @@
       "dash_action": "shake",
       "camera": "push_in",
       "overlay": "467 °C",
-      "fx": ["dust", "shake"]
+      "fx": [
+        "dust",
+        "shake"
+      ]
     },
     {
       "text": "and the air pushes down ninety-three times harder than on Earth, under clouds of sulfuric acid.",
@@ -84,14 +98,19 @@
       "dash_action": "float",
       "camera": "pull_out",
       "overlay": "93× PRESSURE",
-      "fx": ["dust", "speed_lines"]
+      "fx": [
+        "dust",
+        "speed_lines"
+      ]
     },
     {
       "text": "So, would you want more birthdays than days?",
       "visual": "One single Dash wearing a small party hat, sitting by a dome window on Venus, waving, orange glowing sky and rocky landscape outside, warm light on Dash",
       "dash_action": "bounce",
       "camera": "orbit",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     }
   ]
 }
