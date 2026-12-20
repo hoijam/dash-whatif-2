@@ -42,9 +42,9 @@
     },
     {
       "text": "Venus spins so slowly that one turn takes two hundred forty-three Earth days.",
-      "visual": "One single Dash, full body, standing upright on a small flat asteroid rock in space, arms relaxed at his sides, smiling, a huge yellowish cloudy planet Venus in the background, stars all around, sunlight on Dash",
+      "visual": "Wide shot: one single small Dash, full body, standing on a small flat asteroid rock in the lower third of the frame, lots of empty space above his head, smiling and pointing up, a huge yellowish cloudy planet Venus behind him, stars all around, sunlight on Dash",
       "dash_action": "float",
-      "camera": "orbit",
+      "camera": "pan_right",
       "overlay": "1 DAY = 243 DAYS",
       "fx": [
         "stars"
