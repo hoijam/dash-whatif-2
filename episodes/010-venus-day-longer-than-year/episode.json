@@ -1,6 +1,6 @@
 {
   "id": "010-venus-day-longer-than-year",
-  "status": "scripted",
+  "status": "published",
   "title": "What if Dash lived on Venus for 1 year?",
   "hook_text": "243 > 225",
   "description": "On Venus, one day is longer than one year. Venus takes 243 Earth days to spin once, but only 225 Earth days to orbit the Sun. Dash the crash test dummy moves into a heat-proof dome to see what that means, plus why the Sun rises in the west there.",
@@ -48,8 +48,7 @@
       "overlay": "1 DAY = 243 DAYS",
       "fx": [
         "stars"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "But one trip around the Sun takes only two hundred twenty-five.",
@@ -112,5 +111,6 @@
         "dust"
       ]
     }
-  ]
+  ],
+  "youtube_id": "R8pA9o9sNWQ"
 }
