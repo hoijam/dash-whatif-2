@@ -1,6 +1,6 @@
 {
   "id": "011-dive-250m-one-breath",
-  "status": "scripted",
+  "status": "published",
   "title": "What if Dash dove 250 m on 1 breath? 🫁",
   "hook_text": "LEMON-SIZED LUNGS",
   "description": "What happens to your lungs underwater, and how deep can you freedive on one breath? Every 10 m of water adds one atmosphere of pressure, so at 250 m your lungs get squeezed to the size of lemons. Dash the crash test dummy takes the dive so you don't have to. Don't try this.\n\nThe math: 1 atm at the surface + 25 atm from 250 m of water ≈ 26 atm. Air volume shrinks by the same factor (Boyle's law): at 10 m, half; at 250 m, about 1/26.",
@@ -76,8 +76,7 @@
       "fx": [
         "dust",
         "shake"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "Now the twist. In 2012, a real freediver went two hundred fifty-three meters down on one breath.",
@@ -88,8 +87,7 @@
       "fx": [
         "dust",
         "speed_lines"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "He made it back up, but nitrogen bubbles caused small strokes in his brain.",
@@ -110,5 +108,6 @@
         "dust"
       ]
     }
-  ]
+  ],
+  "youtube_id": "l5lZ_X6ETOQ"
 }
