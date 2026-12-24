@@ -29,7 +29,7 @@ Status: [ ] open · [s] scripted · [p] published
 
 ## Human body (thought experiments only, never advice)
 - [p] 007 Dash doesn't sleep for 11 days – public 2026-12-17 SbbJUVL7HaI
-- [ ] Dash holds his breath at the deepest freediving depth (4/4/4)
+- [s] 011 Dash dives 250 m on one breath (4/4/4)
 - [ ] What 9 G of acceleration does to a fighter pilot (Dash) (5/5/4)
 - [ ] Dash's body at absolute zero (4/4/4)
 - [ ] How long Dash survives in deep space without a suit vs. on the Moon (4/4/4)
