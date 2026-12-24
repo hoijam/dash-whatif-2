@@ -42,7 +42,9 @@
       "visual": "One single Dash in swim goggles standing on the edge of a boat on a deep blue open ocean, taking a huge breath with puffed cheeks, sunny sky, bright light on Dash",
       "dash_action": "bounce",
       "camera": "push_in",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "Every ten meters down, the water adds one more atmosphere of pressure.",
@@ -50,7 +52,9 @@
       "dash_action": "fall",
       "camera": "pan_right",
       "overlay": "+1 ATM EVERY 10 M",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "At just ten meters, his lungs are already squeezed to half their size.",
@@ -58,23 +62,34 @@
       "dash_action": "float",
       "camera": "push_in",
       "overlay": "10 M = ½ LUNGS",
-      "fx": ["dust", "shake"]
+      "fx": [
+        "dust",
+        "shake"
+      ]
     },
     {
       "text": "At two hundred fifty meters, the pressure is twenty-six times stronger. His lungs are the size of lemons.",
-      "visual": "One single small Dash floating in very deep dark blue ocean water, almost black around him, faint blue light from far above, his face strained, a weighted dive rope next to him",
+      "visual": "One single small Dash, full body, floating in deep blue ocean water, his face strained, lit brightly by a diver's torch beam so his orange skin and white helmet glow clearly, deep blue water fading darker below, a dive rope next to him",
       "dash_action": "shake",
       "camera": "pull_out",
       "overlay": "26× PRESSURE",
-      "fx": ["dust", "shake"]
+      "fx": [
+        "dust",
+        "shake"
+      ],
+      "regen": true
     },
     {
       "text": "Now the twist. In 2012, a real freediver went two hundred fifty-three meters down on one breath.",
-      "visual": "One single small Dash next to a long vertical dive rope with a depth tag in deep blue water, looking down into the darkness, light rays from above",
+      "visual": "One single small Dash, full body, next to a long vertical dive rope with a depth tag in medium blue water, looking down, brightly lit by sun rays from above so his orange skin and white helmet are clearly visible",
       "dash_action": "float",
       "camera": "pan_left",
       "overlay": "2012 · 253 M",
-      "fx": ["dust", "speed_lines"]
+      "fx": [
+        "dust",
+        "speed_lines"
+      ],
+      "regen": true
     },
     {
       "text": "He made it back up, but nitrogen bubbles caused small strokes in his brain.",
@@ -82,14 +97,18 @@
       "dash_action": "shake",
       "camera": "orbit",
       "overlay": "NITROGEN BUBBLES",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "So don't try this. Would you even make it to ten meters?",
       "visual": "One single Dash floating happily at the surface of a sunny blue sea with a bright orange life ring, giving a thumbs up, clear sky",
       "dash_action": "float",
       "camera": "pull_out",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     }
   ]
 }
