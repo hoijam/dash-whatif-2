@@ -1,6 +1,6 @@
 {
   "id": "012-lightning-hits-dash",
-  "status": "scripted",
+  "status": "published",
   "title": "What if 300 million volts hit Dash? ⚡",
   "hook_text": "HOTTER THAN SUN",
   "description": "What happens when lightning hits you, and could you survive a lightning strike? A typical bolt carries about 300 million volts and heats the air to 50,000 °F, five times hotter than the surface of the Sun. Dash the crash test dummy takes the hit, and the survival number is not what you'd guess. When thunder roars, go indoors.",
@@ -73,8 +73,7 @@
       "fx": [
         "speed_lines",
         "shake"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "Dash is a crash test dummy, so he just gets a little crispy. But what about a person?",
@@ -112,8 +111,8 @@
       "camera": "pull_out",
       "fx": [
         "dust"
-      ],
-      "regen": true
+      ]
     }
-  ]
+  ],
+  "youtube_id": "1r6XjZs1vHQ"
 }

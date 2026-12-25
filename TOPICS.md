@@ -24,7 +24,7 @@ Status: [ ] open · [s] scripted · [p] published
 - [ ] Earth's oxygen disappears for 5 seconds (5/5/5)
 - [ ] Gravity doubles for one minute (5/5/5)
 - [ ] Dash rides the fastest elevator to the top of a 100 km tower (4/5/5)
-- [s] 012 A lightning bolt hits Dash (4/5/4)
+- [p] 012 A lightning bolt hits Dash (4/5/4)
 - [ ] Dash survives a volcano's lava lake? (4/5/4 – no gore)
 
 ## Human body (thought experiments only, never advice)
