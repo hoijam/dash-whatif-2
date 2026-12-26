@@ -24,7 +24,16 @@ def split(still: Path, plate: Path | None, out_dash: Path, out_plate: Path):
     rgb = np.asarray(img)
     a = _rembg_alpha(img)
     if plate and plate.exists():
-        bg = np.asarray(Image.open(plate).convert("RGB").resize(img.size, Image.LANCZOS))
+        bg_img = Image.open(plate).convert("RGB").resize(img.size, Image.LANCZOS)
+        # Guard: sometimes the "remove the character" edit leaves Dash in the plate (often moved or
+        # rescaled), which shows up as a ghost double behind the cut-out. If the plate still has a
+        # big foreground figure, throw it away and use inpainting instead.
+        left = float((_rembg_alpha(bg_img) > 0.5).sum())
+        if left > 0.35 * max(1.0, float((a > 0.5).sum())):
+            print(f"plate {plate.name} still contains the character; using inpainting")
+            plate = None
+    if plate and plate.exists():
+        bg = np.asarray(bg_img)
         diff = cv2.GaussianBlur(np.abs(rgb.astype(np.int16) - bg.astype(np.int16)).max(axis=2).astype(np.uint8), (9, 9), 0)
         d = (diff > 28).astype(np.uint8)
         d = cv2.morphologyEx(d, cv2.MORPH_CLOSE, np.ones((41, 41), np.uint8))

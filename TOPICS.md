@@ -11,9 +11,9 @@ Status: [ ] open · [s] scripted · [p] published
 - [ ] Dash stands on the Sun for one second (5/5/5)
 - [p] 006 Dash falls into a black hole: which part goes first? (5/5/5) – public 2026-12-08 QlevrNcuZPQ
 - [ ] The Moon disappears tonight (5/4/5)
-- [ ] Earth stops spinning for one second (5/5/5)
+- [p] 008 Earth stops spinning in one second (5/5/5) – poll option A of 007
 - [ ] Dash jumps on Saturn's rings (4/5/5)
-- [ ] A day on Venus lasts longer than its year (4/4/5)
+- [p] 010 A day on Venus lasts longer than its year (4/4/5)
 - [ ] Dash throws a baseball at the speed of light (5/5/5)
 
 ## Earth & physics
@@ -24,12 +24,12 @@ Status: [ ] open · [s] scripted · [p] published
 - [ ] Earth's oxygen disappears for 5 seconds (5/5/5)
 - [ ] Gravity doubles for one minute (5/5/5)
 - [ ] Dash rides the fastest elevator to the top of a 100 km tower (4/5/5)
-- [ ] A lightning bolt hits Dash's helmet (4/5/4)
+- [p] 012 A lightning bolt hits Dash (4/5/4)
 - [ ] Dash survives a volcano's lava lake? (4/5/4 – no gore)
 
 ## Human body (thought experiments only, never advice)
-- [ ] Dash doesn't sleep for 11 days (5/3/4)
-- [ ] Dash holds his breath at the deepest freediving depth (4/4/4)
+- [p] 007 Dash doesn't sleep for 11 days – public 2026-12-17 SbbJUVL7HaI
+- [p] 011 Dash dives 250 m on one breath (4/4/4)
 - [ ] What 9 G of acceleration does to a fighter pilot (Dash) (5/5/4)
 - [ ] Dash's body at absolute zero (4/4/4)
 - [ ] How long Dash survives in deep space without a suit vs. on the Moon (4/4/4)
@@ -37,7 +37,8 @@ Status: [ ] open · [s] scripted · [p] published
 ## Technology & scale
 - [p] 003 Dash shrinks to the size of an ant (5/5/5)
 - [ ] Dash grows to 1 km tall (5/5/5)
-- [ ] All the world's people jump at the same time (5/5/5)
+- [p] 009 All the world's people jump at the same time (5/5/5)
 - [ ] A 1 km asteroid hits the ocean next to Dash (5/5/4 – no casualties shown)
 - [ ] The internet switches off worldwide for 24 hours (5/3/5)
 - [p] 005 Dash drives a car at Mach 1 (4/5/5) – public 2026-12-07 HwP5rz3NleE
+- [p] 013 Dash rides the fastest roller coaster (4/5/5)

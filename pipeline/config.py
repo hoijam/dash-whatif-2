@@ -1,4 +1,4 @@
-"""Shared settings for the Dash 'What If?' pipeline. Secrets come from environment variables."""
+"""Shared settings for the Dash vs. Physics pipeline. Secrets come from environment variables."""
 import os
 from pathlib import Path
 
@@ -22,6 +22,8 @@ TTS_MODEL = os.environ.get("DASH_TTS_MODEL", "eleven_multilingual_v2")
 IMAGE_PROVIDER = os.environ.get("DASH_IMAGES", "cloudflare")
 # "layers" = Dash cut out and animated over a clean background plate (free, CPU); "kenburns" = old zoom/pan on stills
 ANIMATION = os.environ.get("DASH_ANIMATION", "layers")
+# Motion strength for camera, parallax and Dash (Samuel wants more motion, 2026-12-18). 1.0 = old look.
+MOTION = float(os.environ.get("DASH_MOTION", "1.8"))
 VIDEO_CLIPS = os.environ.get("DASH_VIDEO", "none")  # "kling" (paid via fal) or "none" (code animation)
 CF_ACCOUNT_ID = os.environ.get("CF_ACCOUNT_ID", "").strip()
 CF_API_TOKEN = os.environ.get("CF_API_TOKEN", "").strip()
@@ -52,6 +54,8 @@ DASH_DESCRIPTION = (
 )
 
 # YouTube
+CHANNEL_NAME = os.environ.get("DASH_CHANNEL_NAME", "Dash vs. Physics")
+CHANNEL_TAG = os.environ.get("DASH_CHANNEL_TAG", "#DashVsPhysics")
 YT_CLIENT_ID = os.environ.get("YT_CLIENT_ID", "").strip()
 YT_CLIENT_SECRET = os.environ.get("YT_CLIENT_SECRET", "").strip()
 YT_REFRESH_TOKEN = os.environ.get("YT_REFRESH_TOKEN", "").strip()
