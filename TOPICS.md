@@ -41,4 +41,4 @@ Status: [ ] open · [s] scripted · [p] published
 - [ ] A 1 km asteroid hits the ocean next to Dash (5/5/4 – no casualties shown)
 - [ ] The internet switches off worldwide for 24 hours (5/3/5)
 - [p] 005 Dash drives a car at Mach 1 (4/5/5) – public 2026-12-07 HwP5rz3NleE
-- [s] 013 Dash rides the fastest roller coaster (4/5/5)
+- [p] 013 Dash rides the fastest roller coaster (4/5/5)

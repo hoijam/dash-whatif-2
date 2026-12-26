@@ -1,6 +1,6 @@
 {
   "id": "013-fastest-roller-coaster",
-  "status": "scripted",
+  "status": "published",
   "title": "240 km/h roller coaster: why goggles? 🎢",
   "hook_text": "4.8 G LAUNCH",
   "description": "What is the fastest roller coaster in the world, and what does 240 km/h do to your body? The record holder in Abu Dhabi launches from 0 to 240 km/h in 4.9 seconds with up to 4.8 g, and every rider has to wear safety goggles. Dash the crash test dummy rides it to find out why.",
@@ -40,7 +40,9 @@
       "visual": "One single Dash sitting in the front seat of a sleek red roller coaster car with no logos, strapped in, grinning nervously, a long straight launch track ahead in a sunny desert theme park, bright light on Dash",
       "dash_action": "shake",
       "camera": "push_in",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "It goes from zero to two hundred forty in just four point nine seconds.",
@@ -48,7 +50,10 @@
       "dash_action": "shake",
       "camera": "pan_right",
       "overlay": "0–240 KM/H IN 4.9 S",
-      "fx": ["speed_lines", "shake"]
+      "fx": [
+        "speed_lines",
+        "shake"
+      ]
     },
     {
       "text": "That launch hits you with up to four point eight g, pressing you hard into your seat.",
@@ -56,7 +61,10 @@
       "dash_action": "shake",
       "camera": "push_in",
       "overlay": "4.8 G",
-      "fx": ["speed_lines", "shake"]
+      "fx": [
+        "speed_lines",
+        "shake"
+      ]
     },
     {
       "text": "Now the twist. Every rider must wear safety goggles.",
@@ -64,7 +72,9 @@
       "dash_action": "bounce",
       "camera": "pull_out",
       "overlay": "GOGGLES ON",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "At that speed, even tiny bits of sand or debris in the air could hurt your eyes.",
@@ -72,7 +82,10 @@
       "dash_action": "shake",
       "camera": "pan_left",
       "overlay": "EYE DANGER",
-      "fx": ["speed_lines", "dust"]
+      "fx": [
+        "speed_lines",
+        "dust"
+      ]
     },
     {
       "text": "The whole ride lasts just ninety-two seconds.",
@@ -80,14 +93,19 @@
       "dash_action": "float",
       "camera": "orbit",
       "overlay": "1 MIN 32 S",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "So, would you ride it, goggles and all?",
       "visual": "One single Dash standing in front of a towering roller coaster track against a blue sky, pointing at it with a big grin, bright light on Dash",
       "dash_action": "bounce",
       "camera": "pull_out",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     }
-  ]
+  ],
+  "youtube_id": "ZanIqOR8p9Y"
 }
