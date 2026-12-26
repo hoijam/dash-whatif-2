@@ -1,0 +1,93 @@
+{
+  "id": "013-fastest-roller-coaster",
+  "status": "scripted",
+  "title": "240 km/h roller coaster: why goggles? 🎢",
+  "hook_text": "4.8 G LAUNCH",
+  "description": "What is the fastest roller coaster in the world, and what does 240 km/h do to your body? The record holder in Abu Dhabi launches from 0 to 240 km/h in 4.9 seconds with up to 4.8 g, and every rider has to wear safety goggles. Dash the crash test dummy rides it to find out why.",
+  "tags": [
+    "what if",
+    "fastest roller coaster",
+    "fastest roller coaster in the world",
+    "240 km/h roller coaster",
+    "g force",
+    "roller coaster physics",
+    "abu dhabi",
+    "science shorts",
+    "dash",
+    "crash test dummy",
+    "Dash vs Physics"
+  ],
+  "hashtags": [
+    "#DashVsPhysics",
+    "#whatif",
+    "#rollercoaster",
+    "#shorts"
+  ],
+  "poll": "Would you ride it: YES, NO, or ONLY WITH DASH? Comment below!",
+  "sources": [
+    {
+      "title": "Guinness World Records (2026): Formula Rossa achieves highest ever rollercoaster launch speed",
+      "url": "https://www.guinnessworldrecords.com/news/2026/4/formula-rossa-achieves-highest-ever-rollercoaster-launch-speed-to-extend-record-legacy"
+    },
+    {
+      "title": "Ferrari World Abu Dhabi: Top facts about the world's fastest roller coaster",
+      "url": "https://ferrariworldabudhabi.com/en/rides/formula-rossa/worlds-fastest-rollercoaster"
+    }
+  ],
+  "segments": [
+    {
+      "text": "What if you and Dash rode a roller coaster at two hundred forty kilometers an hour? You'd feel almost five times heavier before the first turn.",
+      "visual": "One single Dash sitting in the front seat of a sleek red roller coaster car with no logos, strapped in, grinning nervously, a long straight launch track ahead in a sunny desert theme park, bright light on Dash",
+      "dash_action": "shake",
+      "camera": "push_in",
+      "fx": ["dust"]
+    },
+    {
+      "text": "It goes from zero to two hundred forty in just four point nine seconds.",
+      "visual": "One single Dash in a red roller coaster car with no logos blasting along a straight track, his cheeks flapping in the wind, motion blur background, bright daylight on Dash",
+      "dash_action": "shake",
+      "camera": "pan_right",
+      "overlay": "0–240 KM/H IN 4.9 S",
+      "fx": ["speed_lines", "shake"]
+    },
+    {
+      "text": "That launch hits you with up to four point eight g, pressing you hard into your seat.",
+      "visual": "One single Dash pressed back hard into a roller coaster seat, face squished by g-force, shoulder harness on, blurred sky behind him, bright light on Dash",
+      "dash_action": "shake",
+      "camera": "push_in",
+      "overlay": "4.8 G",
+      "fx": ["speed_lines", "shake"]
+    },
+    {
+      "text": "Now the twist. Every rider must wear safety goggles.",
+      "visual": "One single Dash wearing big clear safety goggles over his eyes, sitting in a roller coaster car with no logos, giving a thumbs up, sunny sky, bright light on Dash",
+      "dash_action": "bounce",
+      "camera": "pull_out",
+      "overlay": "GOGGLES ON",
+      "fx": ["dust"]
+    },
+    {
+      "text": "At that speed, even tiny bits of sand or debris in the air could hurt your eyes.",
+      "visual": "One single small Dash wearing safety goggles in a speeding roller coaster car, tiny grains of desert sand flying toward him in the wind, desert landscape, bright light on Dash",
+      "dash_action": "shake",
+      "camera": "pan_left",
+      "overlay": "EYE DANGER",
+      "fx": ["speed_lines", "dust"]
+    },
+    {
+      "text": "The whole ride lasts just ninety-two seconds.",
+      "visual": "One single Dash climbing out of a stopped red roller coaster car with no logos at the station, dizzy happy face, goggles pushed up on his helmet, bright light on Dash",
+      "dash_action": "float",
+      "camera": "orbit",
+      "overlay": "1 MIN 32 S",
+      "fx": ["dust"]
+    },
+    {
+      "text": "So, would you ride it, goggles and all?",
+      "visual": "One single Dash standing in front of a towering roller coaster track against a blue sky, pointing at it with a big grin, bright light on Dash",
+      "dash_action": "bounce",
+      "camera": "pull_out",
+      "fx": ["dust"]
+    }
+  ]
+}
