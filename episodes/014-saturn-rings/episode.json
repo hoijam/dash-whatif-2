@@ -79,7 +79,7 @@
       "visual": "One single Dash floating near Saturn, watching streams of tiny icy particles falling from the rings toward the planet like glittering rain, sunlight on Dash, sad face",
       "dash_action": "float",
       "camera": "push_in",
-      "overlay": "GONE IN 100–300M YEARS",
+      "overlay": "RING RAIN",
       "fx": ["stars", "infall"]
     },
     {
