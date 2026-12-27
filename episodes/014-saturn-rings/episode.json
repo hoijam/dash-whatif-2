@@ -1,6 +1,6 @@
 {
   "id": "014-saturn-rings",
-  "status": "scripted",
+  "status": "published",
   "title": "Saturn's rings are only 10 m thick 🪐",
   "hook_text": "THINNER THAN PAPER",
   "description": "Can you stand on Saturn's rings, and what are Saturn's rings made of? They reach 282,000 km from the planet but are typically only about 10 m thick, and they're billions of chunks of ice and rock. Dash the crash test dummy tries to land on them, plus why the rings may be younger than the dinosaurs.\n\nThe math: 282,000 km ÷ 10 m ≈ 28 million. A 0.1 mm sheet of paper with the same shape would be about 2.8 km wide.",
@@ -40,7 +40,9 @@
       "visual": "One single Dash floating in space just above Saturn's bright icy rings, the giant golden planet Saturn behind him, stars, sunlight brightly lighting his orange skin and white helmet",
       "dash_action": "float",
       "camera": "push_in",
-      "fx": ["stars"]
+      "fx": [
+        "stars"
+      ]
     },
     {
       "text": "The rings reach two hundred eighty-two thousand kilometers from Saturn, but they're only about ten meters thick.",
@@ -48,7 +50,9 @@
       "dash_action": "float",
       "camera": "pan_right",
       "overlay": "282,000 KM · 10 M",
-      "fx": ["stars"]
+      "fx": [
+        "stars"
+      ]
     },
     {
       "text": "Shrink that down and it's a sheet of paper almost three kilometers wide.",
@@ -56,7 +60,9 @@
       "dash_action": "bounce",
       "camera": "pull_out",
       "overlay": "PAPER · 2.8 KM WIDE",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "And it isn't solid. It's billions of chunks of ice and rock, from dust to the size of a house.",
@@ -64,7 +70,10 @@
       "dash_action": "tumble",
       "camera": "orbit",
       "overlay": "ICE + ROCK",
-      "fx": ["stars", "dust"]
+      "fx": [
+        "stars",
+        "dust"
+      ]
     },
     {
       "text": "Now the twist. The rings may be younger than the dinosaurs.",
@@ -72,7 +81,9 @@
       "dash_action": "bounce",
       "camera": "pan_left",
       "overlay": "10–100 MILLION YEARS",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "And they're slowly raining onto Saturn. In a few hundred million years, they could be gone.",
@@ -80,14 +91,20 @@
       "dash_action": "float",
       "camera": "push_in",
       "overlay": "RING RAIN",
-      "fx": ["stars", "infall"]
+      "fx": [
+        "stars",
+        "infall"
+      ]
     },
     {
       "text": "Lucky us, we get to see them. Would you still jump?",
       "visual": "One single Dash floating in space giving a thumbs up with Saturn and its glowing rings behind him, stars, bright sunlight on Dash",
       "dash_action": "float",
       "camera": "pull_out",
-      "fx": ["stars"]
+      "fx": [
+        "stars"
+      ]
     }
-  ]
+  ],
+  "youtube_id": "tqd6MnyXjkU"
 }
