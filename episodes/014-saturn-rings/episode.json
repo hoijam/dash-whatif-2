@@ -1,0 +1,93 @@
+{
+  "id": "014-saturn-rings",
+  "status": "scripted",
+  "title": "Saturn's rings are only 10 m thick 🪐",
+  "hook_text": "THINNER THAN PAPER",
+  "description": "Can you stand on Saturn's rings, and what are Saturn's rings made of? They reach 282,000 km from the planet but are typically only about 10 m thick, and they're billions of chunks of ice and rock. Dash the crash test dummy tries to land on them, plus why the rings may be younger than the dinosaurs.\n\nThe math: 282,000 km ÷ 10 m ≈ 28 million. A 0.1 mm sheet of paper with the same shape would be about 2.8 km wide.",
+  "tags": [
+    "what if",
+    "saturn's rings",
+    "can you stand on saturn's rings",
+    "what are saturn's rings made of",
+    "how thick are saturn's rings",
+    "saturn",
+    "space facts",
+    "science shorts",
+    "dash",
+    "crash test dummy",
+    "Dash vs Physics"
+  ],
+  "hashtags": [
+    "#DashVsPhysics",
+    "#whatif",
+    "#saturn",
+    "#shorts"
+  ],
+  "poll": "Should Dash visit Jupiter or the Sun next? Comment JUPITER or SUN!",
+  "sources": [
+    {
+      "title": "NASA Science: Saturn facts (rings: ice and rock, up to 282,000 km, about 10 m thick)",
+      "url": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+      "title": "EarthSky: Saturn's rings, 10 weird facts (age, ring rain, 100–300 million years)",
+      "url": "https://earthsky.org/space/saturns-rings-10-weird-facts/"
+    }
+  ],
+  "segments": [
+    {
+      "text": "What if Dash tried to stand on Saturn's rings? You'd sink through ten meters of ice and rock before you could stop.",
+      "visual": "One single Dash floating in space just above Saturn's bright icy rings, the giant golden planet Saturn behind him, stars, sunlight brightly lighting his orange skin and white helmet",
+      "dash_action": "float",
+      "camera": "push_in",
+      "fx": ["stars"]
+    },
+    {
+      "text": "The rings reach two hundred eighty-two thousand kilometers from Saturn, but they're only about ten meters thick.",
+      "visual": "Wide shot: one single small Dash in the lower third of the frame, floating next to the edge of Saturn's vast flat rings stretching to the horizon, lots of space above his head, sunlight on Dash",
+      "dash_action": "float",
+      "camera": "pan_right",
+      "overlay": "282,000 KM · 10 M",
+      "fx": ["stars"]
+    },
+    {
+      "text": "Shrink that down and it's a sheet of paper almost three kilometers wide.",
+      "visual": "One single Dash standing on a sunny green meadow holding a single thin white sheet of paper that stretches far into the distance, amazed face, bright daylight on Dash",
+      "dash_action": "bounce",
+      "camera": "pull_out",
+      "overlay": "PAPER · 2.8 KM WIDE",
+      "fx": ["dust"]
+    },
+    {
+      "text": "And it isn't solid. It's billions of chunks of ice and rock, from dust to the size of a house.",
+      "visual": "One single Dash floating among tumbling chunks of sparkling ice and grey rock of many sizes in space, one ice block as big as a house nearby, sunlight brightly lighting Dash",
+      "dash_action": "tumble",
+      "camera": "orbit",
+      "overlay": "ICE + ROCK",
+      "fx": ["stars", "dust"]
+    },
+    {
+      "text": "Now the twist. The rings may be younger than the dinosaurs.",
+      "visual": "One single Dash standing next to a friendly cartoon dinosaur in a prehistoric jungle, both looking up at a sky where a faint Saturn with rings is visible, warm light on Dash",
+      "dash_action": "bounce",
+      "camera": "pan_left",
+      "overlay": "10–100 MILLION YEARS",
+      "fx": ["dust"]
+    },
+    {
+      "text": "And they're slowly raining onto Saturn. In a few hundred million years, they could be gone.",
+      "visual": "One single Dash floating near Saturn, watching streams of tiny icy particles falling from the rings toward the planet like glittering rain, sunlight on Dash, sad face",
+      "dash_action": "float",
+      "camera": "push_in",
+      "overlay": "GONE IN 100–300M YEARS",
+      "fx": ["stars", "infall"]
+    },
+    {
+      "text": "Lucky us, we get to see them. Would you still jump?",
+      "visual": "One single Dash floating in space giving a thumbs up with Saturn and its glowing rings behind him, stars, bright sunlight on Dash",
+      "dash_action": "float",
+      "camera": "pull_out",
+      "fx": ["stars"]
+    }
+  ]
+}
