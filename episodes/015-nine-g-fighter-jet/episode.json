@@ -1,6 +1,6 @@
 {
   "id": "015-nine-g-fighter-jet",
-  "status": "scripted",
+  "status": "published",
   "title": "At 9 G your head weighs 45 kg ✈️",
   "hook_text": "9 G = LIGHTS OUT",
   "description": "What does 9 G do to your body, and why do fighter pilots black out? Dash the crash test dummy pulls 9 G in a fighter jet: everything weighs nine times more, blood sinks into the legs, vision greys out, then goes black. Most untrained people pass out somewhere between 4 and 6 G.\n\nThe math: a head of about 5 kg × 9 G ≈ 45 kg of load on the neck.",
@@ -43,8 +43,7 @@
       "camera": "push_in",
       "fx": [
         "speed_lines"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "At nine G, everything weighs nine times more. Dash's five-kilo head suddenly weighs forty-five.",
@@ -84,8 +83,7 @@
       "overlay": "4–6 G",
       "fx": [
         "swirl"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "Pilots fight back. A g-suit squeezes their legs, and they tense every muscle and breathe in short bursts.",
@@ -107,5 +105,6 @@
         "dust"
       ]
     }
-  ]
+  ],
+  "youtube_id": "2z9VuecaXaI"
 }
