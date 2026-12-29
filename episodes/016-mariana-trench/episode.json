@@ -1,6 +1,6 @@
 {
   "id": "016-mariana-trench",
-  "status": "scripted",
+  "status": "published",
   "title": "Mariana Trench: 1 ton on every cm² 🌊",
   "hook_text": "EVEREST FITS IN HERE",
   "description": "How deep is the Mariana Trench, and how much pressure is at the bottom? Dash the crash test dummy sinks to the Challenger Deep, about 10,935 m down. Mount Everest would fit inside with about 2 km of water above its peak, and the pressure is over 1,000 times what you feel at sea level. Yet a snailfish has been filmed at 8,336 m.\n\nThe math: 1 atmosphere ≈ 1 kg on every cm², so 1,000 atmospheres ≈ 1 ton on every cm².",
@@ -62,8 +62,7 @@
       "overlay": "EVEREST FITS",
       "fx": [
         "dust"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "Down there, the pressure is over a thousand times what you feel at the beach.",
@@ -104,5 +103,6 @@
         "dust"
       ]
     }
-  ]
+  ],
+  "youtube_id": "Tmv5_Elw-tg"
 }
