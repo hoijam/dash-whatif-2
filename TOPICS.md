@@ -20,7 +20,7 @@ Status: [ ] open · [s] scripted · [p] published
 - [p] 004 Dash drills a tunnel through the Earth and jumps in (5/5/5)
 - [ ] Dash falls from the edge of space (Felix Baumgartner-style, no real person shown) (5/5/4)
 - [ ] All ice on Earth melts at once: where's the new coast? (5/5/5)
-- [ ] Dash stands at the bottom of the Mariana Trench (5/5/5)
+- [s] 016 Dash stands at the bottom of the Mariana Trench (5/5/5)
 - [ ] Earth's oxygen disappears for 5 seconds (5/5/5)
 - [ ] Gravity doubles for one minute (5/5/5)
 - [ ] Dash rides the fastest elevator to the top of a 100 km tower (4/5/5)
