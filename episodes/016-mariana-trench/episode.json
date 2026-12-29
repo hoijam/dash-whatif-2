@@ -17,11 +17,22 @@
     "crash test dummy",
     "Dash vs Physics"
   ],
-  "hashtags": ["#DashVsPhysics", "#whatif", "#marianatrench", "#shorts"],
+  "hashtags": [
+    "#DashVsPhysics",
+    "#whatif",
+    "#marianatrench",
+    "#shorts"
+  ],
   "poll": "Would you ride down with Dash? Comment YES or NO!",
   "sources": [
-    {"title": "Live Science: How deep is the Mariana Trench? (10,935 m per NOAA 2021, over 1,000× sea-level pressure, about 2,100 m deeper than Everest is tall)", "url": "https://www.livescience.com/how-deep-is-the-mariana-trench"},
-    {"title": "University of Western Australia: deepest fish ever filmed, a snailfish at 8,336 m (2023)", "url": "https://uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish"}
+    {
+      "title": "Live Science: How deep is the Mariana Trench? (10,935 m per NOAA 2021, over 1,000× sea-level pressure, about 2,100 m deeper than Everest is tall)",
+      "url": "https://www.livescience.com/how-deep-is-the-mariana-trench"
+    },
+    {
+      "title": "University of Western Australia: deepest fish ever filmed, a snailfish at 8,336 m (2023)",
+      "url": "https://uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish"
+    }
   ],
   "segments": [
     {
@@ -29,7 +40,9 @@
       "visual": "One single Dash sinking down through deep blue ocean water with his arms spread, bubbles rising around him, a bright shaft of light from above lighting his orange skin and white helmet",
       "dash_action": "fall",
       "camera": "push_in",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "The Challenger Deep is almost eleven kilometers down.",
@@ -37,15 +50,20 @@
       "dash_action": "shake",
       "camera": "pan_right",
       "overlay": "10,935 M",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "Drop Mount Everest in, and its peak still sits two kilometers under water.",
-      "visual": "One single Dash floating underwater next to a giant snowy mountain peak that is completely under the sea, fish swimming past the summit, sunlight beams from above brightly lighting Dash",
+      "visual": "Wide underwater shot of a giant snowy mountain peak standing completely under the sea, deep blue water far above the summit, one single small Dash in the lower third of the frame floating beside the summit, lots of space above his head, sunlight beams brightly lighting Dash",
       "dash_action": "float",
       "camera": "pull_out",
-      "overlay": "EVEREST: 2 KM UNDER",
-      "fx": ["dust"]
+      "overlay": "EVEREST FITS",
+      "fx": [
+        "dust"
+      ],
+      "regen": true
     },
     {
       "text": "Down there, the pressure is over a thousand times what you feel at the beach.",
@@ -53,7 +71,9 @@
       "dash_action": "bounce",
       "camera": "push_in",
       "overlay": "1,000× PRESSURE",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "That's like a small car pressing on every square centimeter of Dash.",
@@ -61,7 +81,9 @@
       "dash_action": "shake",
       "camera": "push_in",
       "overlay": "1 TON / CM²",
-      "fx": ["speed_lines"]
+      "fx": [
+        "speed_lines"
+      ]
     },
     {
       "text": "And yet, life holds on. A tiny snailfish was filmed more than eight kilometers deep.",
@@ -69,14 +91,18 @@
       "dash_action": "float",
       "camera": "orbit",
       "overlay": "SNAILFISH · 8,336 M",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "Only a thick steel sphere gets you all the way down. Would you ride with Dash?",
       "visual": "One single Dash giving a thumbs up through the window of a thick round steel deep sea submersible resting on the dark sea floor, bright floodlights lighting Dash",
       "dash_action": "float",
       "camera": "pull_out",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     }
   ]
 }
