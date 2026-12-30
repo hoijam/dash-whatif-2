@@ -44,11 +44,9 @@
       "visual": "One single giant Dash standing in a city among generic glass skyscrapers with no logos, the tallest tower only reaches his knee, Dash fully in frame with space above his helmet, clear blue sky behind him, bright daylight on his orange skin and white helmet",
       "dash_action": "float",
       "camera": "pull_out",
-      "overlay": "555× TALLER",
       "fx": [
         "dust"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "But weight grows faster than strength. Make Dash ten times taller, and he's a thousand times heavier.",
@@ -58,8 +56,7 @@
       "overlay": "×1,000 WEIGHT",
       "fx": [
         "speed_lines"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "His bones only get a hundred times thicker.",
