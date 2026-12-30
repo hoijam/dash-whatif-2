@@ -1,6 +1,6 @@
 {
   "id": "017-one-km-giant",
-  "status": "scripted",
+  "status": "published",
   "title": "What if you were 1 km tall? 🦴",
   "hook_text": "FIRST STEP: SNAP",
   "description": "What if you were 1 km tall, and why can't giants exist? Dash the crash test dummy grows to 1 km, and the square-cube law breaks him: make a body 10 times taller and it gets 1,000 times heavier, but its bones only get 100 times stronger. Biologist J.B.S. Haldane showed in 1926 that a giant just 10 times our height would break his thighbones with every step.\n\nThe math: 1 km ÷ 1.8 m ≈ 555 times taller, so about 555³ ≈ 171 million times heavier, but bones only 555² ≈ 308,000 times thicker.",
@@ -98,5 +98,6 @@
         "dust"
       ]
     }
-  ]
+  ],
+  "youtube_id": "7j1X0OagiDQ"
 }
