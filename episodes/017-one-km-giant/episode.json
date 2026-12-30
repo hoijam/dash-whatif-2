@@ -41,23 +41,25 @@
     },
     {
       "text": "That's over five hundred times taller than a person, and taller than any skyscraper.",
-      "visual": "One single giant Dash standing next to a row of generic glass skyscrapers with no logos, the tallest tower only reaches his knee, clouds around his chest, bright daylight on Dash",
+      "visual": "One single giant Dash standing in a city among generic glass skyscrapers with no logos, the tallest tower only reaches his knee, Dash fully in frame with space above his helmet, clear blue sky behind him, bright daylight on his orange skin and white helmet",
       "dash_action": "float",
       "camera": "pull_out",
       "overlay": "555× TALLER",
       "fx": [
         "dust"
-      ]
+      ],
+      "regen": true
     },
     {
       "text": "But weight grows faster than strength. Make Dash ten times taller, and he's a thousand times heavier.",
-      "visual": "One single Dash standing on a giant old-fashioned balance scale in a bright lab, the scale bending under his weight, surprised face, brightly lit",
+      "visual": "One single Dash standing on a big flat bathroom scale in a bright lab, the scale's needle spinning wildly, his arms at his sides, surprised face, small Dash in the lower half with space above his head, brightly lit",
       "dash_action": "bounce",
       "camera": "push_in",
       "overlay": "×1,000 WEIGHT",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "regen": true
     },
     {
       "text": "His bones only get a hundred times thicker.",
