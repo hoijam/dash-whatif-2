@@ -1,0 +1,103 @@
+{
+  "id": "017-one-km-giant",
+  "status": "scripted",
+  "title": "What if you were 1 km tall? 🦴",
+  "hook_text": "FIRST STEP: SNAP",
+  "description": "What if you were 1 km tall, and why can't giants exist? Dash the crash test dummy grows to 1 km, and the square-cube law breaks him: make a body 10 times taller and it gets 1,000 times heavier, but its bones only get 100 times stronger. Biologist J.B.S. Haldane showed in 1926 that a giant just 10 times our height would break his thighbones with every step.\n\nThe math: 1 km ÷ 1.8 m ≈ 555 times taller, so about 555³ ≈ 171 million times heavier, but bones only 555² ≈ 308,000 times thicker.",
+  "tags": [
+    "what if",
+    "what if you were 1 km tall",
+    "why can't giants exist",
+    "square cube law",
+    "giant",
+    "on being the right size",
+    "science shorts",
+    "dash",
+    "crash test dummy",
+    "Dash vs Physics"
+  ],
+  "hashtags": [
+    "#DashVsPhysics",
+    "#whatif",
+    "#giant",
+    "#shorts"
+  ],
+  "poll": "Should Dash shrink to ant size again or grow even bigger? Comment SHRINK or GROW!",
+  "sources": [
+    {
+      "title": "J.B.S. Haldane, On Being the Right Size (1926): giants 10× taller weigh 1,000×, bone cross-sections only 100×, thighs would break every step",
+      "url": "https://www.cs.utexas.edu/~witchel/380L/papers/right-size.html"
+    }
+  ],
+  "segments": [
+    {
+      "text": "What if Dash grew to one kilometer tall? His own legs would snap on his very first step.",
+      "visual": "Low angle shot of one single giant Dash standing above a small city, his head reaching the clouds, tiny buildings around his feet, bright sunlight on his orange skin and white helmet",
+      "dash_action": "shake",
+      "camera": "push_in",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "That's over five hundred times taller than a person, and taller than any skyscraper.",
+      "visual": "One single giant Dash standing next to a row of generic glass skyscrapers with no logos, the tallest tower only reaches his knee, clouds around his chest, bright daylight on Dash",
+      "dash_action": "float",
+      "camera": "pull_out",
+      "overlay": "555× TALLER",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "But weight grows faster than strength. Make Dash ten times taller, and he's a thousand times heavier.",
+      "visual": "One single Dash standing on a giant old-fashioned balance scale in a bright lab, the scale bending under his weight, surprised face, brightly lit",
+      "dash_action": "bounce",
+      "camera": "push_in",
+      "overlay": "×1,000 WEIGHT",
+      "fx": [
+        "speed_lines"
+      ]
+    },
+    {
+      "text": "His bones only get a hundred times thicker.",
+      "visual": "One single Dash standing in a bright white lab with a glowing see-through x-ray view of his leg bones, worried face looking down at his legs, brightly lit",
+      "dash_action": "float",
+      "camera": "pan_left",
+      "overlay": "×100 BONES",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "Back in 1926, biologist J. B. S. Haldane worked it out. A giant just ten times our height would break his thighbones with every step.",
+      "visual": "One single giant Dash in a green valley taking a big step, cracks of light glowing at his knees, shocked face, bright sunlight on Dash",
+      "dash_action": "fall",
+      "camera": "push_in",
+      "overlay": "SNAP",
+      "fx": [
+        "shake",
+        "dust"
+      ]
+    },
+    {
+      "text": "At a full kilometer, Dash would be about a hundred seventy million times heavier.",
+      "visual": "One single small Dash in the lower third of the frame sitting on the ground next to a huge pile of collapsed giant boulders, lots of space above his head, bright daylight on Dash",
+      "dash_action": "shake",
+      "camera": "pull_out",
+      "overlay": "×171 MILLION",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "That's why elephants have thick legs, and giants stay in movies. Should Dash shrink back?",
+      "visual": "One single Dash standing next to a friendly elephant on a sunny savanna, both looking at the camera, Dash giving a thumbs up, bright sunlight on Dash",
+      "dash_action": "bounce",
+      "camera": "pull_out",
+      "fx": [
+        "dust"
+      ]
+    }
+  ]
+}

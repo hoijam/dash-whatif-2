@@ -36,7 +36,7 @@ Status: [ ] open · [s] scripted · [p] published
 
 ## Technology & scale
 - [p] 003 Dash shrinks to the size of an ant (5/5/5)
-- [ ] Dash grows to 1 km tall (5/5/5)
+- [s] 017 Dash grows to 1 km tall (5/5/5)
 - [p] 009 All the world's people jump at the same time (5/5/5)
 - [ ] A 1 km asteroid hits the ocean next to Dash (5/5/4 – no casualties shown)
 - [ ] The internet switches off worldwide for 24 hours (5/3/5)
