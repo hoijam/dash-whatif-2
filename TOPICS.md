@@ -7,7 +7,7 @@ Status: [ ] open · [s] scripted · [p] published
 ## Space
 - [p] 001 Helmet off on the Moon (5/5/5)
 - [x] Helmet off on Mars – scripted as 002, rejected by Samuel (too similar to 001)
-- [ ] Dash falls into Jupiter (5/5/5) – poll option B of 001
+- [s] 018 Dash falls into Jupiter (5/5/5) – poll option B of 001
 - [ ] Dash stands on the Sun for one second (5/5/5)
 - [p] 006 Dash falls into a black hole: which part goes first? (5/5/5) – public 2026-12-08 QlevrNcuZPQ
 - [ ] The Moon disappears tonight (5/4/5)
