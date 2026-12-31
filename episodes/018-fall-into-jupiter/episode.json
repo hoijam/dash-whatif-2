@@ -17,19 +17,34 @@
     "crash test dummy",
     "Dash vs Physics"
   ],
-  "hashtags": ["#DashVsPhysics", "#whatif", "#jupiter", "#shorts"],
+  "hashtags": [
+    "#DashVsPhysics",
+    "#whatif",
+    "#jupiter",
+    "#shorts"
+  ],
   "poll": "Should Dash try the Sun next? Comment SUN or NO WAY!",
   "sources": [
-    {"title": "NASA Science: Jupiter facts (no solid surface, ~1,000 Earths fit inside, winds up to 539 km/h, Great Red Spot about twice as wide as Earth, liquid and metallic hydrogen)", "url": "https://science.nasa.gov/jupiter/facts/"},
-    {"title": "NASA NSSDC Jupiter fact sheet (gravity 24.79 m/s²)", "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"}
+    {
+      "title": "NASA Science: Jupiter facts (no solid surface, ~1,000 Earths fit inside, winds up to 539 km/h, Great Red Spot about twice as wide as Earth, liquid and metallic hydrogen)",
+      "url": "https://science.nasa.gov/jupiter/facts/"
+    },
+    {
+      "title": "NASA NSSDC Jupiter fact sheet (gravity 24.79 m/s²)",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    }
   ],
   "segments": [
     {
       "text": "What if Dash jumped into Jupiter? There's no ground to land on, so he'd just keep falling.",
-      "visual": "One single Dash falling head first toward the huge striped orange and beige clouds of Jupiter, arms spread, stars behind, bright sunlight lighting his orange skin and white helmet",
+      "visual": "One single Dash falling feet first toward the huge striped orange and beige clouds of Jupiter, his body upright and facing the camera, shocked open-mouth face clearly visible, arms raised, stars behind, bright sunlight lighting his orange skin and white helmet",
       "dash_action": "fall",
       "camera": "push_in",
-      "fx": ["stars", "speed_lines"]
+      "fx": [
+        "stars",
+        "speed_lines"
+      ],
+      "regen": true
     },
     {
       "text": "Jupiter is so big that about a thousand Earths could fit inside.",
@@ -37,7 +52,9 @@
       "dash_action": "float",
       "camera": "pull_out",
       "overlay": "1,000 EARTHS",
-      "fx": ["stars"]
+      "fx": [
+        "stars"
+      ]
     },
     {
       "text": "Its pull is two and a half times Earth's. Dash feels like he's carrying two more Dashes.",
@@ -45,7 +62,9 @@
       "dash_action": "shake",
       "camera": "push_in",
       "overlay": "2.5× GRAVITY",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "Winds near the equator reach five hundred thirty-nine kilometers an hour.",
@@ -53,15 +72,21 @@
       "dash_action": "tumble",
       "camera": "pan_right",
       "overlay": "539 KM/H",
-      "fx": ["speed_lines", "swirl"]
+      "fx": [
+        "speed_lines",
+        "swirl"
+      ]
     },
     {
       "text": "And the Great Red Spot is a storm about twice as wide as Earth.",
-      "visual": "One single small Dash in the lower third of the frame floating above a gigantic swirling red storm, lots of space above his head, sunlight brightly lighting Dash",
+      "visual": "One single Dash floating upright above a gigantic swirling red storm seen from above, Dash in the lower half of the frame facing the camera with space above his head, his face and white helmet brightly lit by the Sun",
       "dash_action": "float",
       "camera": "orbit",
       "overlay": "STORM: 2× EARTH",
-      "fx": ["swirl"]
+      "fx": [
+        "swirl"
+      ],
+      "regen": true
     },
     {
       "text": "Deeper down, the pressure squeezes hydrogen into a liquid, then into something like metal.",
@@ -69,14 +94,18 @@
       "dash_action": "fall",
       "camera": "push_in",
       "overlay": "METAL HYDROGEN",
-      "fx": ["dust"]
+      "fx": [
+        "dust"
+      ]
     },
     {
       "text": "Even spacecraft get crushed and melted down there. Should Dash try the Sun next?",
       "visual": "One single Dash floating safely in space far from Jupiter, giving a nervous thumbs up, the striped planet behind him, bright sunlight on Dash",
       "dash_action": "float",
       "camera": "pull_out",
-      "fx": ["stars"]
+      "fx": [
+        "stars"
+      ]
     }
   ]
 }
