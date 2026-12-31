@@ -1,6 +1,6 @@
 {
   "id": "018-fall-into-jupiter",
-  "status": "scripted",
+  "status": "published",
   "title": "Falling into Jupiter at 2.5× gravity 🌀",
   "hook_text": "NO GROUND. EVER.",
   "description": "What if you fell into Jupiter? Dash the crash test dummy jumps into the biggest planet: there is no solid surface, gravity is about 2.5 times Earth's, winds reach 539 km/h, and deep down the pressure turns hydrogen into a liquid and then into a metal-like conductor.\n\nThe math: Jupiter's gravity 24.79 m/s² ÷ Earth's 9.81 m/s² ≈ 2.5.",
@@ -43,8 +43,7 @@
       "fx": [
         "stars",
         "speed_lines"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "Jupiter is so big that about a thousand Earths could fit inside.",
@@ -85,8 +84,7 @@
       "overlay": "STORM: 2× EARTH",
       "fx": [
         "swirl"
-      ],
-      "regen": true
+      ]
     },
     {
       "text": "Deeper down, the pressure squeezes hydrogen into a liquid, then into something like metal.",
@@ -107,5 +105,6 @@
         "stars"
       ]
     }
-  ]
+  ],
+  "youtube_id": "biqHgyfSZjU"
 }
