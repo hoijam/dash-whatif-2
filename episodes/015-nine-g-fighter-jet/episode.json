@@ -1,0 +1,110 @@
+{
+  "id": "015-nine-g-fighter-jet",
+  "status": "published",
+  "title": "At 9 G your head weighs 45 kg ✈️",
+  "hook_text": "9 G = LIGHTS OUT",
+  "description": "What does 9 G do to your body, and why do fighter pilots black out? Dash the crash test dummy pulls 9 G in a fighter jet: everything weighs nine times more, blood sinks into the legs, vision greys out, then goes black. Most untrained people pass out somewhere between 4 and 6 G.\n\nThe math: a head of about 5 kg × 9 G ≈ 45 kg of load on the neck.",
+  "tags": [
+    "what if",
+    "9 g",
+    "g force",
+    "what does 9 g feel like",
+    "why do fighter pilots black out",
+    "g-loc",
+    "fighter jet",
+    "human body facts",
+    "science shorts",
+    "dash",
+    "crash test dummy",
+    "Dash vs Physics"
+  ],
+  "hashtags": [
+    "#DashVsPhysics",
+    "#whatif",
+    "#gforce",
+    "#shorts"
+  ],
+  "poll": "Could you stay awake at 9 G? Comment YES or NO!",
+  "sources": [
+    {
+      "title": "Wikipedia: G-LOC (untrained people black out at 4–6 g, about 12 s of unconsciousness, greyout and blackout)",
+      "url": "https://en.wikipedia.org/wiki/G-LOC"
+    },
+    {
+      "title": "FAA pilot safety brochure: Acceleration in aviation (tunnel vision, greyout, blackout, up to 9 G in fighter jets, anti-G straining)",
+      "url": "https://www.faa.gov/pilots/safety/pilotsafetybrochures/media/acceleration.pdf"
+    }
+  ],
+  "segments": [
+    {
+      "text": "What if Dash pulled nine G in a fighter jet? Your blood drains out of your brain and you black out in seconds.",
+      "visual": "One single Dash seated inside the cockpit of a generic grey fighter jet with no markings, seen from the front through the open canopy, his face and helmet large in frame, cheeks pulled down by force, bright blue sky behind, bright sunlight on his orange skin and white helmet",
+      "dash_action": "shake",
+      "camera": "push_in",
+      "fx": [
+        "speed_lines"
+      ]
+    },
+    {
+      "text": "At nine G, everything weighs nine times more. Dash's five-kilo head suddenly weighs forty-five.",
+      "visual": "Close up of one single Dash in a fighter jet cockpit, his heavy head sinking down into his shoulders, strained face, bright daylight through the canopy on Dash",
+      "dash_action": "shake",
+      "camera": "push_in",
+      "overlay": "HEAD: 45 KG",
+      "fx": [
+        "speed_lines"
+      ]
+    },
+    {
+      "text": "His heart can't pump hard enough. The blood sinks into his legs.",
+      "visual": "One single Dash standing in a bright white science lab, a glowing see-through diagram on his body shows red blood flowing down from his head into his legs, brightly lit",
+      "dash_action": "float",
+      "camera": "pan_left",
+      "overlay": "BLOOD SINKS",
+      "fx": [
+        "infall"
+      ]
+    },
+    {
+      "text": "His eyes go first. Colors fade to grey, then tunnel vision, then black.",
+      "visual": "One single Dash in a fighter jet cockpit seen from the front, a dark grey vignette closing in around him like a tunnel, worried face, his face and helmet still brightly lit",
+      "dash_action": "float",
+      "camera": "push_in",
+      "overlay": "GREYOUT",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "Most untrained people pass out somewhere between four and six G.",
+      "visual": "One single Dash slumped asleep in the seat of an open centrifuge training cabin at the end of a long spinning arm in a bright hangar, Dash large and clearly visible in the middle of the frame, eyes closed, brightly lit so orange skin and white helmet glow",
+      "dash_action": "tumble",
+      "camera": "orbit",
+      "overlay": "4–6 G",
+      "fx": [
+        "swirl"
+      ]
+    },
+    {
+      "text": "Pilots fight back. A g-suit squeezes their legs, and they tense every muscle and breathe in short bursts.",
+      "visual": "One single Dash wearing a green inflated g-suit over his navy suit, flexing his arms and tensing hard in a fighter cockpit, determined face, bright sunlight on Dash",
+      "dash_action": "bounce",
+      "camera": "pull_out",
+      "overlay": "G-SUIT",
+      "fx": [
+        "speed_lines"
+      ]
+    },
+    {
+      "text": "Pass out anyway, and you're gone for about twelve seconds. In a jet, that's forever. Could you hold on?",
+      "visual": "One single Dash in a fighter jet cockpit waking up groggy and giving a shaky thumbs up, blue sky and clouds outside, bright sunlight on Dash",
+      "dash_action": "float",
+      "camera": "pull_out",
+      "overlay": "12 S OUT",
+      "fx": [
+        "dust"
+      ]
+    }
+  ],
+  "youtube_id": "2z9VuecaXaI"
+}

@@ -18,6 +18,8 @@ from PIL import Image
 from . import config
 
 W, H, FPS = config.WIDTH, config.HEIGHT, config.FPS
+# Motion strength (Samuel 2026-12-18: "mehr Bewegung"). 1.0 = the old, calmer look.
+M = config.MOTION
 
 
 # ---------- helpers ----------
@@ -242,34 +244,34 @@ def segment(dash_png: Path | None, plate_png: Path, seg: dict, dur: float, dest:
         # --- camera ---
         z, ox, oy, roll = 1.10, 0.0, 0.0, 0.0
         if camera == "push_in":
-            z = 1.08 + 0.10 * smooth(p)
+            z = 1.08 + 0.10 * M * smooth(p)
         elif camera == "pull_out":
-            z = 1.26 - 0.16 * smooth(p)
+            z = 1.08 + 0.16 * M - 0.16 * M * smooth(p)
         elif camera == "pan_left":
-            ox = 60 - 120 * smooth(p); z = 1.16
+            ox = (60 - 120 * smooth(p)) * M; z = 1.10 + 0.06 * M
         elif camera == "pan_right":
-            ox = -60 + 120 * smooth(p); z = 1.16
+            ox = (-60 + 120 * smooth(p)) * M; z = 1.10 + 0.06 * M
         elif camera == "orbit":
-            ox = 50 * math.sin(p * 3.1); roll = 2.5 * math.sin(p * 3.1); z = 1.16
+            ox = 50 * M * math.sin(p * 3.1); roll = 2.5 * M * math.sin(p * 3.1); z = 1.10 + 0.06 * M
         if punch_at is not None and t >= punch_at:
             z += 0.06 * math.exp(-(t - punch_at) * 7)  # punch-in when the number badge pops
-        sh = 10 if "shake" in fx else 4
+        sh = (10 if "shake" in fx else 4) * M
         ox += sh * noise1(t * 0.18, seed); oy += sh * noise1(t * 0.18, seed + 9)
         roll += (0.8 if "shake" in fx else 0.3) * noise1(t * 0.12, seed + 4)
         cam = affine(W / 2, H / 2, z, z, roll, ox, oy)
         # depth parallax motion (pixels at depth 1)
         px = py = 0.0
-        dz = 0.10 * smooth(p)
+        dz = 0.10 * M * smooth(p)
         if camera == "pan_left":
-            px = -90 + 180 * smooth(p)
+            px = (-90 + 180 * smooth(p)) * M
         elif camera == "pan_right":
-            px = 90 - 180 * smooth(p)
+            px = (90 - 180 * smooth(p)) * M
         elif camera == "orbit":
-            px = 80 * math.sin(p * 3.1 - 1.5); py = 25 * math.cos(p * 3.1)
+            px = 80 * M * math.sin(p * 3.1 - 1.5); py = 25 * M * math.cos(p * 3.1)
         elif camera == "pull_out":
-            dz = 0.12 * (1 - smooth(p))
+            dz = 0.12 * M * (1 - smooth(p))
         elif camera == "push_in":
-            dz = 0.12 * smooth(p); px = 30 * math.sin(p * 2)
+            dz = 0.12 * M * smooth(p); px = 30 * M * math.sin(p * 2)
 
         # --- background ---
         if "swirl" in fx:
@@ -310,9 +312,9 @@ def segment(dash_png: Path | None, plate_png: Path, seg: dict, dur: float, dest:
             pv = pivot
             talk = 0.0  # (voice squash removed: read as trembling)
             if action == "float":
-                ty = 18 * math.sin(t * 2.2 + seed)
-                tx = 10 * math.sin(t * 1.3 + seed)
-                rot = 4 * math.sin(t * 1.7 + seed)
+                ty = 18 * M * math.sin(t * 2.2 + seed)
+                tx = 10 * M * math.sin(t * 1.3 + seed)
+                rot = 4 * M * math.sin(t * 1.7 + seed)
             elif action == "tumble":
                 rot = -25 + 55 * t
                 tx = -40 + 80 * p + 15 * math.sin(t * 3)
@@ -333,7 +335,7 @@ def segment(dash_png: Path | None, plate_png: Path, seg: dict, dur: float, dest:
                 rot = 25 * k + 3 * math.sin(t * 2)
             elif action == "bounce":
                 hop = abs(math.sin(t * 4.2))
-                ty = -55 * hop
+                ty = -55 * M * hop
                 land = max(0.0, 0.25 - hop) * 4  # 1 at landing
                 sy *= 1 - 0.12 * land + 0.06 * hop
                 sx *= 1 + 0.10 * land
@@ -342,7 +344,7 @@ def segment(dash_png: Path | None, plate_png: Path, seg: dict, dur: float, dest:
                 ty = -200 + 500 * p
                 rot = 20 * math.sin(t * 6)
             elif action == "shake":  # nervous sway, slow enough not to look like a glitch
-                tx = 14 * math.sin(t * 3.2); rot = 3.5 * math.sin(t * 2.6 + 1); ty = 6 * math.sin(t * 5.0)
+                tx = 14 * M * math.sin(t * 3.2); rot = 3.5 * M * math.sin(t * 2.6 + 1); ty = 6 * M * math.sin(t * 5.0)
             sy *= 1 + talk
             sx *= 1 - talk * 0.5
             fit = 0.78 * H / max(dash_h * sy, 1)  # never let Dash grow out of the frame

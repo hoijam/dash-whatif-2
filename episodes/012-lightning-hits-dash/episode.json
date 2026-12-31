@@ -1,0 +1,118 @@
+{
+  "id": "012-lightning-hits-dash",
+  "status": "published",
+  "title": "What if 300 million volts hit Dash? ⚡",
+  "hook_text": "HOTTER THAN SUN",
+  "description": "What happens when lightning hits you, and could you survive a lightning strike? A typical bolt carries about 300 million volts and heats the air to 50,000 °F, five times hotter than the surface of the Sun. Dash the crash test dummy takes the hit, and the survival number is not what you'd guess. When thunder roars, go indoors.",
+  "tags": [
+    "what if",
+    "lightning",
+    "struck by lightning",
+    "could you survive a lightning strike",
+    "what happens when lightning hits you",
+    "300 million volts",
+    "lightning hotter than the sun",
+    "lightning safety",
+    "science shorts",
+    "dash",
+    "crash test dummy",
+    "Dash vs Physics"
+  ],
+  "hashtags": [
+    "#DashVsPhysics",
+    "#whatif",
+    "#lightning",
+    "#shorts"
+  ],
+  "poll": "Before this video, how many people did you think survive a lightning strike: 10%, 50% or 90%? Comment your guess!",
+  "sources": [
+    {
+      "title": "National Weather Service: Lightning power (300 million volts, 30,000 amps)",
+      "url": "https://www.weather.gov/safety/lightning-power"
+    },
+    {
+      "title": "National Weather Service: Lightning temperature (50,000 °F, 5x the Sun's surface)",
+      "url": "https://weather.gov/safety/lightning-temperature"
+    },
+    {
+      "title": "CDC: Lightning strike victim data (almost 90% survive)",
+      "url": "https://www.cdc.gov/lightning/data-research/"
+    },
+    {
+      "title": "NOAA JetStream: Lightning FAQ (odds of being struck)",
+      "url": "https://noaa.gov/jetstream/lightning/frequently-asked-questions"
+    }
+  ],
+  "segments": [
+    {
+      "text": "What if lightning struck you and Dash? Three hundred million volts, and most people don't die. But why?",
+      "visual": "One single Dash standing alone in an open grassy field under a dark purple stormy sky, a huge bright lightning bolt striking the ground in the distance behind him, Dash brightly lit by the flash, surprised face",
+      "dash_action": "shake",
+      "camera": "push_in",
+      "fx": [
+        "dust",
+        "shake"
+      ]
+    },
+    {
+      "text": "A typical bolt carries three hundred million volts. A US wall socket has one hundred twenty.",
+      "visual": "One single Dash standing in a cozy living room next to a wall power socket, pointing at it and laughing, a window behind him showing a lightning storm outside, warm lamp light on Dash",
+      "dash_action": "bounce",
+      "camera": "pan_right",
+      "overlay": "300,000,000 V vs 120 V",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "It heats the air to fifty thousand degrees Fahrenheit. That's five times hotter than the surface of the Sun.",
+      "visual": "Wide shot: one single small Dash, full body, standing on a hilltop in the lower third of the frame, lots of night sky above his head with a blinding white lightning bolt crackling across it, his orange skin and white helmet brightly lit by the flash",
+      "dash_action": "shake",
+      "camera": "pull_out",
+      "overlay": "5× THE SUN",
+      "fx": [
+        "speed_lines",
+        "shake"
+      ]
+    },
+    {
+      "text": "Dash is a crash test dummy, so he just gets a little crispy. But what about a person?",
+      "visual": "One single Dash sitting on wet grass after a storm, his white helmet slightly smoking, a small puff of smoke above his head, goofy dazed smile, soft evening light on Dash",
+      "dash_action": "float",
+      "camera": "orbit",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "Now the twist. Almost ninety percent of people struck by lightning survive.",
+      "visual": "One single Dash standing in a field under clearing stormy skies with a rainbow behind him, holding up a big sign with a green check mark, happy face, sunlight on Dash",
+      "dash_action": "bounce",
+      "camera": "push_in",
+      "overlay": "~90% SURVIVE",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "Your odds of ever being struck? About one in nineteen thousand.",
+      "visual": "One single Dash standing next to a giant pair of dice in a sunny park, scratching his helmet thoughtfully, blue sky with a few dark clouds far away",
+      "dash_action": "float",
+      "camera": "pan_left",
+      "overlay": "1 IN 18,864",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "So when thunder roars, go indoors. Did you guess ninety percent?",
+      "visual": "One single Dash standing in the open front door of a cozy house, waving, an empty warm-lit hallway behind him, dark storm clouds and rain outside, warm light on Dash",
+      "dash_action": "bounce",
+      "camera": "pull_out",
+      "fx": [
+        "dust"
+      ]
+    }
+  ],
+  "youtube_id": "1r6XjZs1vHQ"
+}

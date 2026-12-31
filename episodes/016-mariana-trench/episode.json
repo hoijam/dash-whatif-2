@@ -1,0 +1,108 @@
+{
+  "id": "016-mariana-trench",
+  "status": "published",
+  "title": "Mariana Trench: 1 ton on every cm² 🌊",
+  "hook_text": "EVEREST FITS IN HERE",
+  "description": "How deep is the Mariana Trench, and how much pressure is at the bottom? Dash the crash test dummy sinks to the Challenger Deep, about 10,935 m down. Mount Everest would fit inside with about 2 km of water above its peak, and the pressure is over 1,000 times what you feel at sea level. Yet a snailfish has been filmed at 8,336 m.\n\nThe math: 1 atmosphere ≈ 1 kg on every cm², so 1,000 atmospheres ≈ 1 ton on every cm².",
+  "tags": [
+    "what if",
+    "mariana trench",
+    "how deep is the mariana trench",
+    "challenger deep",
+    "deep sea pressure",
+    "deepest point in the ocean",
+    "ocean facts",
+    "science shorts",
+    "dash",
+    "crash test dummy",
+    "Dash vs Physics"
+  ],
+  "hashtags": [
+    "#DashVsPhysics",
+    "#whatif",
+    "#marianatrench",
+    "#shorts"
+  ],
+  "poll": "Would you ride down with Dash? Comment YES or NO!",
+  "sources": [
+    {
+      "title": "Live Science: How deep is the Mariana Trench? (10,935 m per NOAA 2021, over 1,000× sea-level pressure, about 2,100 m deeper than Everest is tall)",
+      "url": "https://www.livescience.com/how-deep-is-the-mariana-trench"
+    },
+    {
+      "title": "University of Western Australia: deepest fish ever filmed, a snailfish at 8,336 m (2023)",
+      "url": "https://uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish"
+    }
+  ],
+  "segments": [
+    {
+      "text": "What if Dash sank to the deepest point of the ocean? Every square centimeter of your body would carry about a ton.",
+      "visual": "One single Dash sinking down through deep blue ocean water with his arms spread, bubbles rising around him, a bright shaft of light from above lighting his orange skin and white helmet",
+      "dash_action": "fall",
+      "camera": "push_in",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "The Challenger Deep is almost eleven kilometers down.",
+      "visual": "One single small Dash in the lower third of the frame, standing at the edge of a huge dark underwater canyon that drops into blue darkness, lots of space above his head, a bright spotlight on Dash",
+      "dash_action": "shake",
+      "camera": "pan_right",
+      "overlay": "10,935 M",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "Drop Mount Everest in, and its peak still sits two kilometers under water.",
+      "visual": "Wide underwater shot of a giant snowy mountain peak standing completely under the sea, deep blue water far above the summit, one single small Dash in the lower third of the frame floating beside the summit, lots of space above his head, sunlight beams brightly lighting Dash",
+      "dash_action": "float",
+      "camera": "pull_out",
+      "overlay": "EVEREST FITS",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "Down there, the pressure is over a thousand times what you feel at the beach.",
+      "visual": "One single Dash on a sunny beach in swim shorts over his navy suit, looking down worried at a sign that points into the sea, bright daylight on Dash",
+      "dash_action": "bounce",
+      "camera": "push_in",
+      "overlay": "1,000× PRESSURE",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "That's like a small car pressing on every square centimeter of Dash.",
+      "visual": "One single Dash standing in a bright white lab holding up his thumb, a tiny toy-sized car balanced on his thumbnail, surprised face, brightly lit",
+      "dash_action": "shake",
+      "camera": "push_in",
+      "overlay": "1 TON / CM²",
+      "fx": [
+        "speed_lines"
+      ]
+    },
+    {
+      "text": "And yet, life holds on. A tiny snailfish was filmed more than eight kilometers deep.",
+      "visual": "One single Dash inside a round deep sea submersible with a big glass window, waving at a small pale pink snailfish outside in the dark water, bright lights of the submersible lighting Dash and the fish",
+      "dash_action": "float",
+      "camera": "orbit",
+      "overlay": "SNAILFISH · 8,336 M",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "Only a thick steel sphere gets you all the way down. Would you ride with Dash?",
+      "visual": "One single Dash giving a thumbs up through the window of a thick round steel deep sea submersible resting on the dark sea floor, bright floodlights lighting Dash",
+      "dash_action": "float",
+      "camera": "pull_out",
+      "fx": [
+        "dust"
+      ]
+    }
+  ],
+  "youtube_id": "Tmv5_Elw-tg"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "011-dive-250m-one-breath",
+  "status": "published",
+  "title": "What if Dash dove 250 m on 1 breath? 🫁",
+  "hook_text": "LEMON-SIZED LUNGS",
+  "description": "What happens to your lungs underwater, and how deep can you freedive on one breath? Every 10 m of water adds one atmosphere of pressure, so at 250 m your lungs get squeezed to the size of lemons. Dash the crash test dummy takes the dive so you don't have to. Don't try this.\n\nThe math: 1 atm at the surface + 25 atm from 250 m of water ≈ 26 atm. Air volume shrinks by the same factor (Boyle's law): at 10 m, half; at 250 m, about 1/26.",
+  "tags": [
+    "what if",
+    "freediving",
+    "how deep can you freedive",
+    "what happens to your lungs underwater",
+    "deepest freedive",
+    "freediving world record",
+    "water pressure",
+    "boyle's law",
+    "human body",
+    "science shorts",
+    "dash",
+    "crash test dummy",
+    "Dash vs Physics"
+  ],
+  "hashtags": [
+    "#DashVsPhysics",
+    "#whatif",
+    "#freediving",
+    "#shorts"
+  ],
+  "poll": "How deep could you go on one breath: 5 m, 10 m or 20 m? Comment your number!",
+  "sources": [
+    {
+      "title": "NOAA Ocean Service: How does pressure change with ocean depth?",
+      "url": "https://oceanservice.noaa.gov/facts/pressure.html"
+    },
+    {
+      "title": "History.com: How freediver Herbert Nitsch survived the deepest freedive",
+      "url": "https://www.history.com/articles/freediver-herbert-nitsch-deepest-freedive"
+    }
+  ],
+  "segments": [
+    {
+      "text": "What if Dash dove two hundred fifty meters on one breath? You'd feel your lungs shrink before you hit ten meters.",
+      "visual": "One single Dash in swim goggles standing on the edge of a boat on a deep blue open ocean, taking a huge breath with puffed cheeks, sunny sky, bright light on Dash",
+      "dash_action": "bounce",
+      "camera": "push_in",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "Every ten meters down, the water adds one more atmosphere of pressure.",
+      "visual": "One single small Dash diving head first underwater in clear blue ocean, sun rays from the surface above, bubbles trailing, lots of open water around him",
+      "dash_action": "fall",
+      "camera": "pan_right",
+      "overlay": "+1 ATM EVERY 10 M",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "At just ten meters, his lungs are already squeezed to half their size.",
+      "visual": "One single Dash swimming underwater in blue ocean, holding his chest with a surprised face, a few bubbles, sun rays from above, light on Dash",
+      "dash_action": "float",
+      "camera": "push_in",
+      "overlay": "10 M = ½ LUNGS",
+      "fx": [
+        "dust",
+        "shake"
+      ]
+    },
+    {
+      "text": "At two hundred fifty meters, the pressure is twenty-six times stronger. His lungs are the size of lemons.",
+      "visual": "One single small Dash, full body, floating in deep blue ocean water, his face strained, lit brightly by a diver's torch beam so his orange skin and white helmet glow clearly, deep blue water fading darker below, a dive rope next to him",
+      "dash_action": "shake",
+      "camera": "pull_out",
+      "overlay": "26× PRESSURE",
+      "fx": [
+        "dust",
+        "shake"
+      ]
+    },
+    {
+      "text": "Now the twist. In 2012, a real freediver went two hundred fifty-three meters down on one breath.",
+      "visual": "One single small Dash, full body, next to a long vertical dive rope with a depth tag in medium blue water, looking down, brightly lit by sun rays from above so his orange skin and white helmet are clearly visible",
+      "dash_action": "float",
+      "camera": "pan_left",
+      "overlay": "2012 · 253 M",
+      "fx": [
+        "dust",
+        "speed_lines"
+      ]
+    },
+    {
+      "text": "He made it back up, but nitrogen bubbles caused small strokes in his brain.",
+      "visual": "One single Dash sitting on a boat deck wrapped in a blanket, looking dizzy and confused, small cartoon stars circling above his helmet, calm sea and sunset sky",
+      "dash_action": "shake",
+      "camera": "orbit",
+      "overlay": "NITROGEN BUBBLES",
+      "fx": [
+        "dust"
+      ]
+    },
+    {
+      "text": "So don't try this. Would you even make it to ten meters?",
+      "visual": "One single Dash floating happily at the surface of a sunny blue sea with a bright orange life ring, giving a thumbs up, clear sky",
+      "dash_action": "float",
+      "camera": "pull_out",
+      "fx": [
+        "dust"
+      ]
+    }
+  ],
+  "youtube_id": "l5lZ_X6ETOQ"
+}

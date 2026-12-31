@@ -1,6 +1,6 @@
-# Dash "What If?" – Shorts pipeline
+# Dash vs. Physics – Shorts pipeline
 
-English YouTube Shorts: Dash the crash test dummy tries extreme what-if scenarios, with real numbers and sources.
+English YouTube Shorts for the channel **Dash vs. Physics** (@DashVsPhysics): Dash the crash test dummy tries extreme what-if scenarios, with real numbers and sources.
 
 ## How an episode is made
 1. `episodes/<id>/episode.json` – script, visuals per segment, title, sources, poll (written and fact-checked by Claude).

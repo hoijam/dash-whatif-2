@@ -30,7 +30,10 @@ def description(episode: dict) -> str:
         lines += [f"- {s['title']}: {s['url']}" for s in episode["sources"]]
         lines.append("")
     lines.append(config.AI_NOTE)
-    tags = " ".join(episode.get("hashtags", ["#whatif", "#science", "#dash"]))
+    tags = list(episode.get("hashtags", ["#whatif", "#science", "#dash"]))
+    if config.CHANNEL_TAG.lower() not in (t.lower() for t in tags):
+        tags.insert(0, config.CHANNEL_TAG)
+    tags = " ".join(tags)
     lines += ["", tags]
     return "\n".join(lines)[:4900]
 
